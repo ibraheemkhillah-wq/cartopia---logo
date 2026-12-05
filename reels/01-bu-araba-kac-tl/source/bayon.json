@@ -1,0 +1,13 @@
+{
+  "brand": "HYUNDAI", "model": "BAYON",
+  "img": "c_arona.jpg", "imgPos": "50% 55%",
+  "shots": [
+    {"img": "c_passat.jpg", "pos": "50% 55%", "at": 3.9, "end": 5.0},
+    {"img": "d_showroom.jpg", "pos": "50% 50%", "at": 5.0, "end": 5.9},
+    {"img": "c_passat.jpg", "pos": "50% 55%", "at": 7.2, "end": 8.6},
+    {"img": "d_showroom.jpg", "pos": "50% 50%", "at": 8.6, "end": 10.0}
+  ],
+  "chips": ["2023", "73.000 km", "1.4 · Otomatik", "Jump"],
+  "options": ["945.000", "1.125.000", "1.340.000"], "correct": 1,
+  "heroNote": "Detaylar ve test sürüşü için DM"
+}
