@@ -1,11 +1,12 @@
 {
   "brand": "HYUNDAI", "model": "BAYON",
-  "img": "c_arona.jpg", "imgPos": "50% 55%",
+  "img": "photos/front34.jpg", "imgPos": "50% 62%",
   "shots": [
-    {"img": "c_passat.jpg", "pos": "50% 55%", "at": 3.9, "end": 5.0},
-    {"img": "d_showroom.jpg", "pos": "50% 50%", "at": 5.0, "end": 5.9},
-    {"img": "c_passat.jpg", "pos": "50% 55%", "at": 7.2, "end": 8.6},
-    {"img": "d_showroom.jpg", "pos": "50% 50%", "at": 8.6, "end": 10.0}
+    {"img": "photos/rear34.jpg", "pos": "50% 60%", "at": 3.9, "end": 4.9},
+    {"img": "photos/dash.jpg",   "pos": "50% 55%", "at": 4.9, "end": 5.9},
+    {"img": "photos/gauge.jpg",  "pos": "50% 50%", "at": 7.3, "end": 8.6},
+    {"img": "photos/rear.jpg",   "pos": "50% 62%", "at": 8.6, "end": 9.8},
+    {"img": "photos/front34b.jpg","pos": "55% 60%", "at": 9.8, "end": 11.0}
   ],
   "chips": ["2023", "73.000 km", "1.4 · Otomatik", "Jump"],
   "options": ["945.000", "1.125.000", "1.340.000"], "correct": 1,
