@@ -2,13 +2,12 @@
 
 | المجلد | المحتوى |
 |---|---|
-| `carousels/4_Kurumsal_100` | Kurumsal · İlan başı 100$ · 7 سلايدات (الغامق) |
 | `carousels/5_Arona_vs_Passat` | Karşılaştırma · Arona mı, Passat mı? · 6 سلايدات (الفاتح) |
 | `carousels/6_Hibrit_Nasil_Calisir` | Araba Sözlüğü · Hibrit nasıl çalışır? · 6 سلايدات (الأفتح) |
 | `preview/` | الأغلفة جنب بعض، الشبكة، وشكل الصفحة |
 | `source/` | ملف التصميم `gen4.py` والصور |
 
-كل الصور 2160×2700. ترتيب النشر بنفس اليوم: 6 ← 5 ← 4. القص 4:5.
+كل الصور 2160×2700. بوست Kurumsal انلغى. السطر بدّه بوست غامق جديد مكانه. القص 4:5.
 
 إعادة التصدير من `source/`:
 

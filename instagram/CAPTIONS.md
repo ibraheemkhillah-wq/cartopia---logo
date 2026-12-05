@@ -1,0 +1,94 @@
+# Captions · جاهزة للنسخ
+
+## 1 · Şeffaf Rapor
+```
+Değişensiz, Tramersiz, Boyasız… İlanlarda sık görüyorsunuz ama tam olarak ne anlama geliyor? 🔍
+
+✅ Değişensiz: Aracın hiçbir kaporta parçası değiştirilmemiş.
+✅ Tramersiz: TRAMER'de hasar kaydı bulunmuyor.
+✅ Boyasız: Hiçbir parçada boya işlemi yapılmamış.
+
+Biz yazdığımızı kanıtlıyoruz. Her aracımızın ekspertiz bilgisi sizinle açıkça paylaşılır.
+
+📍 Başakşehir, İstanbul
+💬 Detaylar için DM veya WhatsApp: +90 555 575 50 80
+
+#cartopia #ikincielaraba #ekspertiz #tramer #değişensiz #boyasız #ikincielaraç #istanbul
+```
+
+## 2 · 2023 Honda ZR-V
+```
+2023 Honda ZR-V Hibrit vitrinde! 🚙✨
+
+🔹 29.500 km
+🔹 Hibrit · 184 hp · Otomatik
+🔹 Değişensiz · Tramersiz
+🔹 PPF kaplamalı
+
+💰 Fiyat: 2.970.000 TL
+
+Ekspertiz bilgisi hazır. Test sürüşü için randevu alın.
+
+📍 Başakşehir, İstanbul
+💬 DM veya WhatsApp: +90 555 575 50 80
+
+Hızlı Satış, Garantili Alış!
+
+#cartopia #hondazrv #honda #hibrit #satılıkaraç #ikincielaraba #istanbul #başakşehir
+```
+
+## 3 · İkinci El Alırken 7 Altın Kural
+```
+İkinci el araba alırken bu 7 kuralı unutmayın 👇
+
+1️⃣ Ekspertiz yaptırın
+2️⃣ TRAMER kaydını sorgulayın
+3️⃣ Kilometreyi kontrol edin
+4️⃣ Servis geçmişine bakın
+5️⃣ Test sürüşü yapın
+6️⃣ Piyasa fiyatını araştırın
+7️⃣ Satışı noterde yapın
+
+📌 Kaydedin, araba alırken işinize yarayacak.
+Araba almak isteyen bir arkadaşınızı etiketleyin!
+
+Cartopia'da içiniz rahat. Sorularınız için DM'den yazın.
+
+#cartopia #ikincielaraba #arabaalırken #ekspertiz #tramer #noter #otomobil #istanbul
+```
+
+## 5 · Arona mı, Passat mı?
+```
+Arona mı, Passat mı? 🤔 İki araç da vitrinimizde!
+
+🅰️ 2024 Seat Arona · Benzin · Otomatik · Hatasız, boyasız · 1.550.000 TL
+🅱️ 2016 VW Passat · Dizel · Otomatik · İçi bej, tertemiz · 1.400.000 TL
+
+Şehir içi ve yeni model mi, uzun yol ve geniş iç hacim mi?
+
+👇 Siz hangisini seçerdiniz? Yorumlara A veya B yazın!
+
+Test sürüşü için DM veya WhatsApp: +90 555 575 50 80
+📍 Başakşehir, İstanbul
+
+#cartopia #seatarona #vwpassat #karşılaştırma #satılıkaraç #ikincielaraba #istanbul
+```
+
+## 6 · Hibrit nasıl çalışır?
+```
+Hibrit araç nasıl çalışır? ⚡🚗
+
+🔋 Benzinli motor + elektrik motoru + batarya
+1️⃣ Elektrik modu: Şehir içinde sessiz ve yakıtsız
+2️⃣ Hibrit mod: Hızlanmada iki motor birlikte
+3️⃣ Benzinli mod: Uzun yolda sabit hızda
+
+♻️ Fren yaparken boşa giden enerji bataryaya geri döner.
+🔌 Fişe takmanıza gerek yok, kendi kendini şarj eder.
+
+📌 Kaydedin ve paylaşın!
+
+Vitrinimizde: 2023 Honda ZR-V Hibrit · Detaylar için DM.
+
+#cartopia #hibrit #hibritaraç #arabasözlüğü #hondazrv #otomobil #ikincielaraba #istanbul
+```
