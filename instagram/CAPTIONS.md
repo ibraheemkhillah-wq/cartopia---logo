@@ -13,7 +13,7 @@ Biz yazdığımızı kanıtlıyoruz. Her aracımızın ekspertiz bilgisi sizinle
 📍 Başakşehir, İstanbul
 💬 Detaylar için DM veya WhatsApp: +90 555 575 50 80
 
-#cartopia #ikincielaraba #ekspertiz #tramer #değişensiz #boyasız #ikincielaraç #istanbul
+#cartopia #ikincielaraba #ekspertiz #tramer #istanbul
 ```
 
 ## 2 · 2023 Honda ZR-V
@@ -34,7 +34,7 @@ Ekspertiz bilgisi hazır. Test sürüşü için randevu alın.
 
 Hızlı Satış, Garantili Alış!
 
-#cartopia #hondazrv #honda #hibrit #satılıkaraç #ikincielaraba #istanbul #başakşehir
+#cartopia #hondazrv #hibrit #satılıkaraç #istanbul
 ```
 
 ## 3 · İkinci El Alırken 7 Altın Kural
@@ -54,7 +54,7 @@ Araba almak isteyen bir arkadaşınızı etiketleyin!
 
 Cartopia'da içiniz rahat. Sorularınız için DM'den yazın.
 
-#cartopia #ikincielaraba #arabaalırken #ekspertiz #tramer #noter #otomobil #istanbul
+#cartopia #ikincielaraba #arabaalırken #ekspertiz #istanbul
 ```
 
 ## 5 · Arona mı, Passat mı?
@@ -71,7 +71,7 @@ Arona mı, Passat mı? 🤔 İki araç da vitrinimizde!
 Test sürüşü için DM veya WhatsApp: +90 555 575 50 80
 📍 Başakşehir, İstanbul
 
-#cartopia #seatarona #vwpassat #karşılaştırma #satılıkaraç #ikincielaraba #istanbul
+#cartopia #seatarona #vwpassat #satılıkaraç #istanbul
 ```
 
 ## 6 · Hibrit nasıl çalışır?
@@ -90,5 +90,5 @@ Hibrit araç nasıl çalışır? ⚡🚗
 
 Vitrinimizde: 2023 Honda ZR-V Hibrit · Detaylar için DM.
 
-#cartopia #hibrit #hibritaraç #arabasözlüğü #hondazrv #otomobil #ikincielaraba #istanbul
+#cartopia #hibrit #hibritaraç #hondazrv #istanbul
 ```
