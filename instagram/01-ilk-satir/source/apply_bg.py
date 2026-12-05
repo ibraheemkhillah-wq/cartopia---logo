@@ -14,7 +14,7 @@ MAP={
  # Row 2 – Karşılaştırma (light)
  'C01':('c_passat.jpg',.40,14),'C02':('c_arona.jpg',.45,16),'C03':('c_passat.jpg',.45,16),'C04':('c_arona.jpg',.35,10),'C05':('c_passat.jpg',.35,10),'C06':('d_showroom.jpg',.35,6),
  # Row 2 – Hibrit (lighter)
- 'S01':('h_34_hq.jpg',.35,14),'S02':('h_34b_hq.jpg',.28,8),'S03':('h_dash_hq.jpg',.28,6),'S04':('h_front_hq.jpg',.30,14),'S05':('h_34_hq.jpg',.26,8),'S06':('h_34b_hq.jpg',.35,14),
+ 'S01':('h_34_hq.jpg',.35,14),'S02':('h_dash_hq.jpg',.30,6),'S03':('h_seat_hq.jpg',.30,6),'S04':('h_front_hq.jpg',.30,14),'S05':('h_front_hq.jpg',.28,8),'S06':('h_34b_hq.jpg',.35,14),
 }
 BG=r'(lightbg|darkbg|mbg|bgL|bgK|bgC|bgS)'
 f=sys.argv[1]; s=open(f).read(); n=0

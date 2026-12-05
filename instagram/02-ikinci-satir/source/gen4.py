@@ -106,13 +106,13 @@ S.append(("S","S01",f'''<div class="bgS"></div>
 S.append(("S","S02",f'''<div class="bgS"></div>
 {eb(L,'2/6',dark=False)}
 <h1 class="nv" style="top:170px;font-size:96px">Hibrit =</h1>
-<div class="eq" style="top:400px">
+<div class="eq" style="top:330px">
   <div class="eqc"><svg viewBox="0 0 64 64"><rect x="10" y="20" width="36" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="4"/><path d="M46 28h8v12h-8M18 20v-6h20v6M10 34H4" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>Benzinli motor</b></div>
   <div class="eqp">+</div>
   <div class="eqc"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="4"/><path d="M34 16l-10 18h10l-4 14 12-20H32z" fill="currentColor"/></svg><b>Elektrik motoru</b></div>
 </div>
-<div class="bat" style="top:840px"><svg viewBox="0 0 64 32"><rect x="2" y="4" width="54" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="4"/><rect x="58" y="11" width="4" height="10" rx="2" fill="currentColor"/><rect x="8" y="10" width="30" height="12" rx="2" fill="currentColor"/></svg><span>+ batarya</span></div>
-<p class="dsc" style="top:1010px">İki motor birlikte çalışır. Araç, duruma göre hangisinin kullanılacağına kendisi karar verir.</p>'''))
+<div class="bat" style="top:780px"><svg viewBox="0 0 64 32"><rect x="2" y="4" width="54" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="4"/><rect x="58" y="11" width="4" height="10" rx="2" fill="currentColor"/><rect x="8" y="10" width="30" height="12" rx="2" fill="currentColor"/></svg><span>+ batarya</span></div>
+<p class="dsc" style="top:930px">İki motor birlikte çalışır. Araç, duruma göre hangisinin kullanılacağına kendisi karar verir.</p>'''))
 modes=[("Elektrik modu","Düşük hız ve şehir trafiği","Sadece elektrik motoru, sessiz ve yakıtsız."),("Hibrit mod","Hızlanma ve ara hızlar","Benzinli motor elektrik üretir, tekerleri elektrik motoru çevirir."),("Benzinli mod","Sabit yüksek hız","Uzun yolda benzinli motor doğrudan devreye girer.")]
 md="".join(f'<div class="mode"><div class="mi">{i+1}</div><div><b>{a}</b><em>{b}</em><span>{c}</span></div></div>' for i,(a,b,c) in enumerate(modes))
 S.append(("S","S03",f'''<div class="bgS"></div>
@@ -120,16 +120,16 @@ S.append(("S","S03",f'''<div class="bgS"></div>
 <h1 class="nv" style="top:170px;font-size:92px">3 sürüş modu</h1>
 <div style="position:absolute;left:84px;right:84px;top:380px;display:flex;flex-direction:column;gap:26px">{md}</div>'''))
 S.append(("S","S04",f'''<div class="bgS"></div>
-<img class="ph" src="h_front_hq.jpg" style="left:84px;right:84px;top:170px;width:912px;height:470px;border-radius:40px;object-position:50% 55%">
+<img class="ph" src="h_front_hq.jpg" style="left:84px;right:84px;top:170px;width:912px;height:520px;border-radius:40px;object-position:50% 62%;box-shadow:0 30px 60px rgba(14,30,68,.25)">
 {eb(L,'4/6',dark=False)}
-<div class="regen" style="top:600px"><svg viewBox="0 0 120 120"><path d="M60 14a46 46 0 1 1-40 23" fill="none" stroke="{BLUE}" stroke-width="10" stroke-linecap="round"/><path d="M8 30l14 10 8-16" fill="none" stroke="{BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 34l-16 30h14l-6 22 20-32H62z" fill="{NAVY}"/></svg></div>
+<div class="regen" style="top:580px"><svg viewBox="0 0 120 120"><path d="M60 14a46 46 0 1 1-40 23" fill="none" stroke="{BLUE}" stroke-width="10" stroke-linecap="round"/><path d="M8 30l14 10 8-16" fill="none" stroke="{BLUE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 34l-16 30h14l-6 22 20-32H62z" fill="{NAVY}"/></svg></div>
 <h1 class="nv" style="top:820px;font-size:84px;text-align:center;left:40px;right:40px">Fren = şarj</h1>
 <p class="dsc" style="top:930px;text-align:center;left:110px;right:110px">Yavaşlarken ve fren yaparken boşa giden enerji bataryaya geri döner.</p>'''))
 S.append(("S","S05",f'''<div class="bgS"></div>
 {eb(L,'5/6',dark=False)}
 <div class="plug"><svg viewBox="0 0 120 120"><path d="M44 18v26M76 18v26M34 44h52v18a26 26 0 0 1-52 0zM60 88v20" fill="none" stroke="{NAVY}" stroke-width="8" stroke-linecap="round"/><path d="M18 18l84 84" stroke="#E5484D" stroke-width="9" stroke-linecap="round"/></svg></div>
-<h1 class="nv" style="top:560px;font-size:90px">Fişe takmanıza<br><span style="color:{BLUE}">gerek yok.</span></h1>
-<div class="cmp2" style="top:820px"><div><b>Hibrit</b><span>Kendi kendini şarj eder</span></div><div><b>Plug-in hibrit</b><span>Prize takılarak da şarj edilir</span></div></div>'''))
+<h1 class="nv" style="top:600px;font-size:96px">Fişe takmanıza<br><span style="color:{BLUE}">gerek yok.</span></h1>
+<div class="cmp2" style="top:880px"><div><b>Hibrit</b><span>Kendi kendini şarj eder</span></div><div><b>Plug-in hibrit</b><span>Prize takılarak da şarj edilir</span></div></div>'''))
 S.append(("S","S06",f'''<div class="bgS"></div>
 <img class="fadeimg" src="h_34b_hq.jpg" style="top:430px;height:760px;object-position:50% 50%">
 {eb(L,'6/6',dark=False)}
@@ -238,10 +238,10 @@ h1.nv{position:absolute;left:84px;right:84px;font-weight:900;font-style:italic;l
 .mode span{display:block;font-size:28px;color:#2A3A5E;line-height:1.35}
 .regen{position:absolute;left:50%;transform:translateX(-50%);width:220px;height:220px;border-radius:50%;background:#fff;box-shadow:0 20px 50px rgba(14,30,68,.25);display:grid;place-items:center;z-index:5}
 .regen svg{width:150px;height:150px}
-.plug{position:absolute;left:50%;top:180px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:#fff;box-shadow:0 30px 60px rgba(14,30,68,.18);display:grid;place-items:center}
+.plug{position:absolute;left:50%;top:200px;transform:translateX(-50%);width:330px;height:330px;border-radius:50%;background:#fff;box-shadow:0 30px 60px rgba(14,30,68,.18);display:grid;place-items:center}
 .plug svg{width:210px;height:210px}
 .cmp2{position:absolute;left:84px;right:84px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.cmp2 div{background:#fff;border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:8px;box-shadow:0 20px 50px rgba(14,30,68,.14)}
+.cmp2 div{background:#fff;border-radius:32px;padding:36px 30px;display:flex;flex-direction:column;gap:8px;box-shadow:0 20px 50px rgba(14,30,68,.14)}
 .cmp2 div:first-child{background:#0E1E44;color:#fff}
 .cmp2 b{font-size:40px;font-weight:900;font-style:italic}
 .cmp2 span{font-size:28px;opacity:.85}
