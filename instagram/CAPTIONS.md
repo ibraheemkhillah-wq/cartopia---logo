@@ -92,3 +92,21 @@ Vitrinimizde: 2023 Honda ZR-V Hibrit · Detaylar için DM.
 
 #cartopia #hibrit #hibritaraç #hondazrv #istanbul
 ```
+
+## Kış Uyarısı (أفتح)
+```
+❄️ Değerli müşterilerimiz, güvenliğiniz için!
+
+Kar yağışı, yollardaki buzlanma ve kayganlığa karşı lütfen dikkatli olun.
+
+⛔ Kapalı yollardan uzak durun
+🐢 Yavaşlayın, takip mesafesini artırın
+
+Yardım ve bilgi için bize ulaşın:
+💬 WhatsApp: +90 555 575 50 80
+📍 Başakşehir, İstanbul
+
+Hepinize güvenli yolculuklar dileriz. 🚗
+
+#cartopia #istanbul #kar #güvenlisürüş #kış
+```
