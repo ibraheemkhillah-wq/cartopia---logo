@@ -65,7 +65,7 @@ S.append(("05",f'''<div class="bgL"></div>{grid}
 <div class="fadeB"></div>
 {head('5/5')}
 <div class="quote">Biz yazdığımızı<br>kanıtlıyoruz.</div>
-<div class="name"><b>Ahmet</b><span>Cartopia</span></div>
+<div class="name"><b><span style="font-weight:600;color:#3E6AB3">Sn.</span> Ahmet</b><span>Cartopia</span></div>
 <div class="chips" style="bottom:190px"><span class="pill solid">Detaylar için DM</span><span class="pill">Başakşehir · İstanbul</span></div>'''))
 
 head_css=open('posts.html').read().split('</style>')[0]
