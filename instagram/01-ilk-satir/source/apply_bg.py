@@ -4,7 +4,7 @@ import re,sys
 # id -> (image, opacity, blur px)
 MAP={
  # Row 1 – Şeffaf Rapor (dark)
- 'T01':('emp_hq.jpg',.30,6),'T02':('v_13.jpg',.35,5),'T05':('v_21.jpg',.32,6),
+ 'T01':('c_passat.jpg',.38,5),'T02':('h_34_hq.jpg',.32,6),'T05':('d_showroom.jpg',.38,5),
  # Row 1 – Honda (light)
  'M02':('h_front_hq.jpg',.45,18),'M03':('h_34_hq.jpg',.45,18),'M04':('h_dash_hq.jpg',.45,18),'M05':('h_seat_hq.jpg',.45,18),
  # Row 1 – Rehber (lighter)

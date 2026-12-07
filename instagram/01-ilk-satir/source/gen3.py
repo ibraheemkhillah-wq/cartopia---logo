@@ -51,7 +51,7 @@ S.append(("03",f'''<img class="full" src="x_dark.jpg" style="filter:blur(4px) sa
 # ---------- 04 Boyasız : paint points ----------
 pts=[(260,560,"108"),(600,660,"112"),(830,520,"105"),(760,860,"110")]
 pp="".join(f'<div class="pt" style="left:{x}px;top:{y}px"><span></span></div><div class="mchip" style="left:{x+30}px;top:{y-80}px">{v}<em>µm</em></div>' for x,y,v in pts)
-S.append(("04",f'''<img class="full" src="v_22.jpg" style="object-position:50% 50%;filter:saturate(1.15) contrast(1.05)"><div class="wash4"></div>
+S.append(("04",f'''<img class="full" src="h_front_hq.jpg" style="object-position:50% 62%;transform:scale(1.9);transform-origin:50% 38%"><div class="wash4"></div>
 {head('4/5')}
 <div class="ttl" style="top:170px">03 · Boyasız</div>
 <div class="desc" style="top:300px">Hiçbir parçada boya işlemi yapılmamış. Her panel tek tek ölçülür.</div>
