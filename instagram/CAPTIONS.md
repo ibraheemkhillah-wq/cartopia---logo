@@ -110,3 +110,18 @@ Hepinize güvenli yolculuklar dileriz. 🚗
 
 #cartopia #istanbul #kar #güvenlisürüş #kış
 ```
+
+## Martı · Galata'dan gelen misafir (فاتح)
+```
+Galata'nın meşhur martısı "O"yu bize getirdi! 🕊️
+
+Biz de her araçta yaptığımızı yaptık, ekspertizini çıkardık:
+✅ Değişensiz
+✅ Tramersiz
+✅ Boyasız
+
+"O" artık Cartopia güvencesinde. 😄
+Martı bile güveniyorsa, siz de gelin görün! 📍 Başakşehir
+
+#cartopia #martı #galata #istanbul #ikincielaraba
+```
