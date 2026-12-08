@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path');
 const args = process.argv.slice(2);
 const out = args[0], music = args[1] && !args[1].startsWith('--') ? args[1] : null;
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
-const FPS = +opt('--fps', 30), DUR = 24, preview = opt('--preview', null);
+const FPS = +opt('--fps', 30), DUR = 26.4, preview = opt('--preview', null);
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });

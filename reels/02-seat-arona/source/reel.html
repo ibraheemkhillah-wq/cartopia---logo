@@ -96,6 +96,25 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#03081A}
 #pSweep{top:900px;height:320px;width:240px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);mix-blend-mode:screen;opacity:0}
 #pChips{left:60px;right:60px;top:1260px;display:flex;justify-content:center;gap:18px}
 .chip{font-weight:600;font-size:34px;padding:14px 30px;border-radius:999px;background:rgba(120,165,255,.14);border:2px solid rgba(150,190,255,.38);backdrop-filter:blur(10px);white-space:nowrap}
+/* sahibinden store scene */
+#shb{inset:0;display:none}
+#shbBg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 45%,#12285A 0%,#0A1734 45%,#03081A 100%)}
+#shbK{position:absolute;left:0;right:0;top:560px;text-align:center;font-weight:600;font-size:44px;color:#BFD3FB}
+#shbK b{display:block;font-weight:900;font-style:italic;font-size:92px;color:#fff;margin-top:6px}
+#shbLogo{position:absolute;left:50%;top:820px;width:640px;height:170px;margin-left:-320px;border-radius:28px;background:#FFE800;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 90px rgba(0,0,0,.5),0 0 80px rgba(255,232,0,.25)}
+#shbLogo span{font-weight:800;font-size:84px;letter-spacing:-.02em;color:#1C1C1C}
+#shbLogo span i{font-style:normal;font-weight:600;font-size:52px;color:#333}
+#shbSearch{position:absolute;left:150px;right:150px;top:1050px;height:110px;border-radius:55px;background:#fff;display:flex;align-items:center;padding:0 40px;gap:24px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+#shbSearch svg{width:46px;height:46px;flex:none}
+#shbQ{font-weight:600;font-size:50px;color:#14264D;white-space:nowrap}
+#shbCaret{display:inline-block;width:4px;height:52px;background:#2E5AA6;margin-left:4px;vertical-align:-8px}
+#shbRes{position:absolute;left:150px;right:150px;top:1190px;height:130px;border-radius:30px;display:flex;align-items:center;gap:26px;padding:0 34px;background:linear-gradient(120deg,rgba(46,90,166,.45),rgba(12,26,60,.7));border:2px solid rgba(150,190,255,.45);backdrop-filter:blur(12px)}
+#shbRes img{height:46px}
+#shbRes .t{font-weight:600;font-size:30px;color:#BFD3FB;line-height:1.25}
+#shbRes .t b{display:block;color:#fff;font-size:36px;font-weight:800}
+#shbRes .go{margin-left:auto;width:64px;height:64px;border-radius:50%;background:linear-gradient(140deg,#8DB6FF,#2E5AA6);display:grid;place-items:center;font-weight:800;font-size:34px}
+#shbSub{position:absolute;left:0;right:0;top:1380px;text-align:center;font-weight:600;font-size:34px;color:#DCE7FB}
+#shbSub b{color:#FFE800;font-weight:700}
 /* end */
 #end{inset:0;display:none}
 #endLogo{position:absolute;left:50%;top:740px;width:760px;transform:translateX(-50%)}
@@ -135,6 +154,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#03081A}
 
   <canvas id="parts" class="abs" width="1080" height="1920"></canvas>
 
+  <div id="shb" class="abs"><div id="shbBg"></div>
+    <div id="shbK">Diğer araçlarımız için<b>bizi takip edin</b></div>
+    <div id="shbLogo"><span>sahibinden<i>.com</i></span></div>
+    <div id="shbSearch"><svg viewBox="0 0 24 24" fill="none" stroke="#2E5AA6" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5.5 5.5"/></svg><span id="shbQ"></span><span id="shbCaret"></span></div>
+    <div id="shbRes"><img src="logo_white.png" alt=""><div class="t"><b>Cartopia</b>Başakşehir · İstanbul</div><div class="go">›</div></div>
+    <div id="shbSub"><b>sahibinden</b>'de “cartopia” yaz, tüm araçlarımızı gör</div>
+  </div>
   <div id="end" class="abs"><div class="abs" style="inset:0;background:radial-gradient(120% 70% at 50% 42%,#12285A 0%,#0A1734 45%,#03081A 100%)"></div>
     <img id="endLogo" src="logo_white.png" alt="">
     <div id="slogan"><b>Hızlı Satış,</b><b class="x">Garantili Alış!</b></div>
@@ -149,7 +175,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#03081A}
   <div id="flash" class="abs"></div>
 </div>
 <script>
-window.DUR=24;
+window.DUR=26.4;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const pr=(t,a,b)=>cl((t-a)/(b-a));
@@ -196,7 +222,7 @@ const FEAT=[
  {t:14.4,rows:['Otomatik Park','Katlanır Aynalar']},
 ];
 const TW=[[0,'Galerimize'],[1.2,'yeni bir'],[2.4,'yıldız geldi'],[3.6,'✦']];
-const SEC=[[0,'YENİ GELEN'],[9.6,'ÖZELLİKLER'],[16.8,'FİYAT'],[21.6,'CARTOPIA']];
+const SEC=[[0,'YENİ GELEN'],[9.6,'ÖZELLİKLER'],[16.8,'FİYAT'],[21.6,'MAĞAZAMIZ'],[24.0,'CARTOPIA']];
 const PRICE='1.550.000';
 
 /* build shot layers */
@@ -257,7 +283,7 @@ function wipePoly(k){ // diagonal reveal from left to right, slanted
 window.render=function(t,frame){
   grain(frame||0);
   /* shake on hits */
-  let sh=0; for(const [tt,amp] of [[4.8,24],[7.2,8],[16.8,6],[19.2,26],[20.0,10],[21.6,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
+  let sh=0; for(const [tt,amp] of [[4.8,24],[7.2,8],[16.8,6],[19.2,26],[20.0,10],[21.6,8],[24.0,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
   $('stage').style.transform=`translate(${sh*.5}px,${sh}px)`;
 
   /* ---------- shots ---------- */
@@ -299,13 +325,13 @@ window.render=function(t,frame){
   /* flash */
   let fl=0; const fx=(tt,a,k)=>t>=tt?a*Math.exp(-(t-tt)*k):0;
   for(let i=0;i<7;i++) fl=Math.max(fl,fx(i*B,.28,14));
-  fl=Math.max(fl,fx(4.8,.9,7),fx(19.2,.95,6),fx(20.0,.35,8),fx(21.6,.5,7));
+  fl=Math.max(fl,fx(4.8,.9,7),fx(19.2,.95,6),fx(20.0,.35,8),fx(21.6,.5,7),fx(24.0,.5,7));
   for(const tt of [7.2,9.6,10.8,12.0,13.2,14.4,15.6,16.8]) fl=Math.max(fl,fx(tt+.12,.18,10));
   $('flash').style.opacity=fl;
 
   /* frame */
   const frIn=fade(t,.1,.6);
-  const frOut=t>=21.6?1-eo(pr(t,21.6,21.9)):1;
+  const frOut=t>=24.0?1-eo(pr(t,24.0,24.3)):1;
   S($('top'),{opacity:frIn*frOut});
   S($('foot'),{opacity:fade(t,.2,.8)*frOut});
   $('foot').querySelector('.line').style.transform=`scaleX(${eo(pr(t,.2,1.1))})`;
@@ -421,15 +447,34 @@ window.render=function(t,frame){
   if(prOn) $('price').style.opacity=Math.min(+$('price').style.opacity,1-pr(t,21.3,21.55));
   particles(t,t>=20?20.0:19.2,540,1060);
 
-  /* end card 21.6–24 */
-  S($('end'),{display:t>=21.6?'block':'none'});
-  if(t>=21.6){
-    const e1=eo(pr(t,21.65,22.3)), e2=eo(pr(t,21.95,22.55)), e3=back(pr(t,22.3,22.8));
+  /* sahibinden store 21.6–24.0 */
+  const shOn=t>=21.6&&t<24.05;
+  S($('shb'),{display:shOn?'block':'none'});
+  if(shOn){
+    const out=eio(pr(t,23.7,24.0));
+    const k=eo(pr(t,21.65,22.1));
+    S($('shbK'),{opacity:k*(1-out),transform:`translateY(${(1-k)*40-out*60}px)`});
+    const lk=back(pr(t,21.85,22.25));
+    S($('shbLogo'),{opacity:cl(lk*1.5)*(1-out),transform:`scale(${(.5+.5*cl(lk,0,1.1))*(1+.02*Math.sin(t*5))}) rotate(${(1-cl(lk))*-6}deg)`});
+    const sk=eo(pr(t,22.05,22.4));
+    S($('shbSearch'),{opacity:sk*(1-out),transform:`translateY(${(1-sk)*50}px)`});
+    const q='cartopia', nq=Math.floor(cl((t-22.35)/0.5)*q.length+1e-6);
+    $('shbQ').textContent=q.slice(0,nq);
+    $('shbCaret').style.opacity=(Math.floor(t*3)%2===0||(t>22.3&&t<22.9))?1:0;
+    const rk=back(pr(t,22.95,23.3));
+    S($('shbRes'),{opacity:cl(rk)*(1-out),transform:`translateY(${(1-cl(rk,0,1.1))*40}px) scale(${.92+.08*cl(rk,0,1.05)})`});
+    const bk=eo(pr(t,23.15,23.45));
+    S($('shbSub'),{opacity:bk*(1-out)});
+  }
+  /* end card 24.0–26.4 */
+  S($('end'),{display:t>=24.0?'block':'none'});
+  if(t>=24.0){
+    const e1=eo(pr(t,24.05,24.7)), e2=eo(pr(t,24.35,24.95)), e3=back(pr(t,24.7,25.2));
     S($('endLogo'),{opacity:e1,transform:`translateX(-50%) scale(${1.25-.25*e1})`,filter:`blur(${(1-e1)*20}px)`});
     S($('slogan'),{opacity:e2,transform:`translateY(${(1-e2)*60}px)`});
     S($('cta'),{opacity:cl(e3),transform:`translateY(${(1-cl(e3,0,1.2))*40}px)`});
   }
-  $('stage').style.filter=`brightness(${1-pr(t,23.4,24)})`;
+  $('stage').style.filter=`brightness(${1-pr(t,25.8,26.4)})`;
 };
 window.render(0,0);
 </script>

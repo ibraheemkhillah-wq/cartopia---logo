@@ -4,7 +4,8 @@
 #   4.8-16.8 drop: braam, half-time drums, 808 with glides, bell arp, strings
 #   16.8-19.2 suspense: everything drops out, heartbeat + clock, reverse cymbal, short silence
 #   19.2-21.6 reveal: big impact, full beat back
-#   21.6-24.0 outro: sustained chord, fade
+#   21.6-24.0 sahibinden store card (beat continues)
+#   24.0-26.4 outro: sustained chord, fade
 # usage: python3 music.py out.wav
 import sys
 import numpy as np
@@ -15,7 +16,7 @@ SR = 44100
 BPM = 100
 B = 60 / BPM            # 0.6 s
 BAR = 4 * B             # 2.4 s
-DUR = 24.0
+DUR = 26.4
 N = int(SR * DUR)
 rng = np.random.default_rng(11)
 
@@ -61,13 +62,13 @@ tt = np.arange(N) / SR
 
 # ---------- strings / pad ----------
 pad = buf()
-for bar in range(11):
+for bar in range(12):
     t0 = bar * BAR; ch = PROG[bar % 4]
     n = int(SR * (BAR + 1.5))
     tone = sum(supersaw(hz(m), n, 0.007) for m in ch) + 0.5 * supersaw(hz(ch[0] - 12), n, 0.004)
     add(pad, tone * env(n, 0.4, 0.8, 0.85, 1.2, BAR), t0, 0.16)
-cut = np.interp(tt, [0, 4.6, 4.8, 9.6, 16.6, 16.8, 19.1, 19.2, 21.6, 24],
-                    [350, 900, 2400, 3200, 3600, 420, 700, 4200, 3000, 700])
+cut = np.interp(tt, [0, 4.6, 4.8, 9.6, 16.6, 16.8, 19.1, 19.2, 21.6, 24.0, 26.4],
+                    [350, 900, 2400, 3200, 3600, 420, 700, 4200, 3600, 3000, 700])
 padf = np.zeros(N)
 for i in range(0, N, 2048):
     sos = butter(2, cut[i], 'low', fs=SR, output='sos')
@@ -126,8 +127,8 @@ def beat(a, b):
         if bar_beat == 1: add(drums, HO, t + B / 2, 0.08)
         t += B
 beat(4.8, 16.8)
-beat(19.2, 21.6)
-add(drums, K, 21.6, 0.8)
+beat(19.2, 24.0)
+add(drums, K, 24.0, 0.8)
 # heartbeat in suspense: double thump per beat
 for t in np.arange(16.8, 19.0, B):
     add(drums, HB, t, 0.55); add(drums, HB, t + 0.16, 0.35)
@@ -147,14 +148,14 @@ def b808(m_from, m_to, d):
     f = 440 * 2 ** ((m - 69) / 12)
     x = np.sin(2 * np.pi * np.cumsum(f) / SR)
     return np.tanh(x * 1.8) * env(n, 0.004, 0.2, 0.75, 0.08, d - 0.08)
-for a, b in ((4.8, 16.8), (19.2, 21.6)):
+for a, b in ((4.8, 16.8), (19.2, 24.0)):
     t = a; prev = ROOT[bar_of(t)]
     while t < b - 1e-6:
         r = ROOT[bar_of(t)]
         add(bass, b808(prev, r, BAR * 0.62), t, 0.55)
         add(bass, b808(r, r + 12 if bar_of(t) % 2 else r, BAR * 0.3), t + BAR * 0.69, 0.4)
         prev = r; t += BAR
-add(bass, b808(ROOT[0] + 12, ROOT[0], 2.2), 21.6, 0.5)
+add(bass, b808(ROOT[0] + 12, ROOT[0], 2.2), 24.0, 0.5)
 bass = lp(bass, 700)
 
 # ---------- bell motif ----------
@@ -166,7 +167,7 @@ def bell(m, d=1.4):
 MOTIF = [(0, 72), (0.75, 75), (1.5, 79), (2.0, 77), (2.5, 75), (3.0, 74)]   # beats, midi
 for t0 in (0.0, 2.4):
     for b_, m in MOTIF: add(bells, bell(m), t0 + b_ * B, 0.10 if t0 == 0 else 0.12)
-for a, b in ((4.8, 16.8), (19.2, 21.6)):
+for a, b in ((4.8, 16.8), (19.2, 24.0)):
     t, k = a, 0
     while t < b - 1e-6:
         ch = PROG[bar_of(t)]
@@ -231,13 +232,15 @@ n = int(SR * 1.0); add(fx, hp(rng.standard_normal(n), 4500) * (np.arange(n) / n)
 add(fx, hit(1.0, 2.5), 19.2, 1.0); braam(19.2, PROG[0], 2.6, 0.3)
 for i in range(7): add(fx, tick(3400), 19.25 + i * 0.1, 0.1)             # digits locking
 for i, m in enumerate((72, 75, 79, 84)): add(fx, chime(m), 20.0 + i * 0.1, 0.06)
-add(fx, whoosh(0.6), 21.35, 0.3); add(fx, hit(0.5, 1.5), 21.6, 0.45)
+add(fx, whoosh(0.6), 21.35, 0.3); add(fx, hit(0.45, 1.2), 21.6, 0.35)
+for i, m in enumerate((79, 84)): add(fx, chime(m), 21.85 + i * 0.12, 0.06)   # store card pop
+add(fx, whoosh(0.6), 23.75, 0.3); add(fx, hit(0.5, 1.5), 24.0, 0.45)
 fx = reverb(fx, 2.0, 0.22)
 
 # ---------- outro chord ----------
 out = buf(); n = int(SR * 2.6)
 tone = sum(supersaw(hz(m), n) for m in (48, 55, 60, 63, 67)) / 5
-add(out, lp(tone * env(n, 0.05, 0.5, 0.6, 1.2, 1.4), 1800), 21.6, 0.32)
+add(out, lp(tone * env(n, 0.05, 0.5, 0.6, 1.2, 1.4), 1800), 24.0, 0.32)
 out = reverb(out, 3.0, 0.45)
 
 # ---------- mix ----------
@@ -246,7 +249,7 @@ gap = np.ones(N)
 for a, b in ((4.70, 4.80), (19.10, 19.20)):
     i0, i1 = int(a * SR), int(b * SR); gap[i0:i1] = np.linspace(1, 0.04, i1 - i0)
 mix *= gap
-f0 = int(22.8 * SR); fade = np.ones(N); fade[f0:] = np.linspace(1, 0, N - f0) ** 1.5
+f0 = int(25.2 * SR); fade = np.ones(N); fade[f0:] = np.linspace(1, 0, N - f0) ** 1.5
 mix *= fade
 mix = hp(mix, 25)
 mix = np.tanh(mix * 1.35) / np.tanh(1.35)
