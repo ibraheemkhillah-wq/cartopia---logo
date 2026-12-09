@@ -14,7 +14,7 @@ Reels #01 (Bayon) and #02 (Arona) are published as they are and stay unchanged.
 ## Caption block (add to every car caption, before the hashtags)
 ```
 📍 Cartopia – Başakşehir / İstanbul
-🔎 Diğer araçlarımız için sahibinden'de "Cartopia" yazın
-🔗 shbd.io/s/jPv5Bm6J
+🔎 Bizi sahibinden'de bulabilirsiniz: "Cartopia"
+🚘 Diğer araçlarımızı görmek için aramada "Cartopia" yazmanız yeterli
 📩 Detaylar ve test sürüşü için DM veya WhatsApp
 ```
