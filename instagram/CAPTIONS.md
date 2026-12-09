@@ -113,20 +113,24 @@ Hepinize güvenli yolculuklar dileriz. 🚗
 
 ## Martı · Galata'dan gelen misafir (فاتح)
 ```
-@espressolabtr, "O"nuzu bulduk! 🕊️
+@espressolabtr merak etmeyin, "O" emin ellerde! 🕊️☕
 
-Galata'nın meşhur martısı bu sefer Başakşehir'e uğradı ve "O"yu bize getirdi.
-Biz de her araçta yaptığımızı yaptık, ekspertizini çıkardık:
+Martımız kahvesini Galata'da içmiş, sonra "Artık araba alma vakti" deyip Başakşehir'e kadar uçmuş. 😄
+
+"O"yu hemen ekspertize soktuk, sonuç tertemiz:
 ✅ Değişensiz
 ✅ Tramersiz
 ✅ Boyasız
 
-Martı bile Cartopia'ya güveniyor. 😄
-Sizce "O"yu geri verelim mi, yoksa vitrinimizde mi kalsın? 👇 Yorumlara yazın!
+Bir kahve ısmarlarsanız ekspertiz raporunu da göndeririz. ☕😉
 
+Peki siz olsanız martıya hangi arabayı önerirdiniz? 👇
+
+━━━━━━━━━━
 Cartopia | Hızlı Satış, Garantili Alış!
 📍 Başakşehir, İstanbul
 💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden mağazamız: shbd.io/s/FRgb6wRC
 
 #cartopia #martı #galata #istanbul #ikincielaraba
 ```
