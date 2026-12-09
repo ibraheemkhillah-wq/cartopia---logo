@@ -156,3 +156,29 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #tramer #arabasözlüğü #ikincielaraba #istanbul
 ```
+
+## Vitrinde · 2024 Renault Clio (فاتح)
+```
+2024 Renault Clio vitrinde! 🚗✨
+
+🔹 1.0 TCe Equilibre · 90 hp
+🔹 Benzin · Otomatik
+🔹 63.000 km · Değişensiz
+🔹 Arka park sensörü, hız sabitleme, yokuş kalkış desteği
+🔹 Yedek anahtar + sıfır yedek lastik
+
+💰 Fiyat: 1.180.000 TL
+🏦 Katılım bankaları aracılığıyla uygun kredi imkânı
+
+Ekspertiz bilgisi şeffaf: sağ arka çamurluk lokal boyalı, kaputta ufak boyasız düzeltme, şase ve airbag hatasız, TRAMER 2 adet bedelsiz.
+
+Test sürüşü için DM'den veya WhatsApp'tan yazın. 👇
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #renaultclio #clio #satılıkaraç #istanbul
+```
