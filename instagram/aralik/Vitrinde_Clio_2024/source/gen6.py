@@ -16,17 +16,17 @@ S.append(("V2",bg('cl_front.jpg')+f'''
 {eb('2/8')}
 <img class="frame" src="cl_front.jpg" style="left:84px;top:170px;width:912px;height:880px;object-position:50% 55%">
 <div class="tagb" style="left:120px;top:990px">Ön Görünüm</div>'''))
-# 3 two angles stacked
-S.append(("V3",bg('cl_34r.jpg')+f'''
+# 3 rear + front angle
+S.append(("V3",bg('cl_34l.jpg')+f'''
 {eb('3/8')}
-<img class="frame" src="cl_34l.jpg" style="left:84px;top:170px;width:600px;height:450px;object-position:45% 60%;transform:rotate(-3deg)">
-<img class="frame" src="cl_34r.jpg" style="left:390px;top:560px;width:620px;height:465px;object-position:55% 60%;transform:rotate(3deg)">
-<div class="tagb" style="left:84px;top:1060px">Showroom'da, her açıdan</div>'''))
+<img class="frame" src="cl_arka.jpg" style="left:84px;top:170px;width:600px;height:450px;object-position:50% 55%;transform:rotate(-3deg)">
+<img class="frame" src="cl_34l.jpg" style="left:390px;top:560px;width:620px;height:465px;object-position:45% 60%;transform:rotate(3deg)">
+<div class="tagb" style="left:84px;top:1060px">Önden ve arkadan</div>'''))
 # 4 interior – dash big + seat inset
 S.append(("V4",bg('cl_dash.jpg',.35,12)+f'''
 {eb('4/8')}
 <img class="frame" src="cl_dash.jpg" style="left:84px;top:170px;width:912px;height:640px;object-position:50% 40%">
-<img class="frame" src="cl_seat.jpg" style="left:560px;top:700px;width:420px;height:340px;object-position:50% 45%;border-width:10px">
+<img class="frame" src="cl_fitis.jpg" style="left:560px;top:700px;width:420px;height:340px;object-position:45% 60%;border-width:10px">
 <div class="ttl" style="top:860px;left:84px;width:440px;font-size:76px">İç Mekan</div>
 <div class="desc" style="top:960px;left:84px;width:440px;font-size:30px">Dijital gösterge · Otomatik vites · Multifonksiyon direksiyon</div>'''))
 # 5 specs table
@@ -45,7 +45,7 @@ S.append(("V6",bg('cl_seat.jpg',.34,12)+f'''
 <div class="eqg">{gi}</div>
 <div class="desc" style="top:1060px;font-size:30px">+ Sıfır, kullanılmamış yedek lastik</div>'''))
 # 7 transparent ekspertiz
-S.append(("V7",bg('cl_34r.jpg',.32,10)+f'''
+S.append(("V7",bg('cl_front.jpg',.32,10)+f'''
 {eb('7/8')}
 <div class="ttl" style="top:170px;font-size:84px">Şeffaf Ekspertiz</div>
 <div class="desc" style="top:280px">Ne varsa açıkça yazıyoruz.</div>
