@@ -134,3 +134,25 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #martı #galata #istanbul #ikincielaraba
 ```
+
+## Araba Sözlüğü · TRAMER kaydı nedir? (أفتح)
+```
+TRAMER kaydı nedir, neden bu kadar önemli? 🔍
+
+TRAMER, aracın sigortadan ödenmiş hasar geçmişidir. Plakaya bağlıdır; araç el değiştirse de kayıt kalır.
+
+📌 Kayıtta neler görünür? Hasar tarihi, tutarı ve kaç kez kayıt olduğu.
+📱 Nasıl sorgulanır? "TRAMER plaka" yazıp 5664'e SMS gönderin ya da e-Devlet'ten sorgulayın.
+⚠️ Kayıt var diye araç kötü değildir; tutara ve hangi parça olduğuna bakın, mutlaka ekspertiz yaptırın.
+
+Cartopia'da her aracın TRAMER bilgisi satıştan önce sizinle paylaşılır. ✅
+Kaydedin, araba alırken işinize yarayacak!
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #tramer #arabasözlüğü #ikincielaraba #istanbul
+```
