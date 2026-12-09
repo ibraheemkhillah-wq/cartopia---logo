@@ -130,7 +130,7 @@ Peki siz olsanız martıya hangi arabayı önerirdiniz? 👇
 Cartopia | Hızlı Satış, Garantili Alış!
 📍 Başakşehir, İstanbul
 💬 WhatsApp: +90 555 575 50 80
-🚗 Sahibinden mağazamız: shbd.io/s/FRgb6wRC
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
 
 #cartopia #martı #galata #istanbul #ikincielaraba
 ```
