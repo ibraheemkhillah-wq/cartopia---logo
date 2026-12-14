@@ -11,6 +11,11 @@ Reels #01 (Bayon) and #02 (Arona) are published as they are and stay unchanged.
   `<script src="../../_shared/sahibinden.js"></script>`, `<script>SHB.mount(document.getElementById('end'))</script>`,
   then `SHB.render(t, T0, 2.4)` inside `window.render`. Extend the music by one bar for the scene.
 
+## End card (every car video: reels and stories)
+The end card always carries three chips: `Başakşehir · İstanbul`, `DM · WhatsApp`, and a yellow
+`sahibinden: Cartopia` chip on its own row (`.chip.y{background:#FFE800;border-color:#E6D100;color:#1C1C1C;font-weight:700}`,
+`#cta` with `flex-wrap:wrap`).
+
 ## Caption block (add to every car caption, before the hashtags)
 ```
 📍 Cartopia – Başakşehir / İstanbul
