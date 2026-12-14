@@ -1,4 +1,5 @@
 /* Cartopia standard closing scene: "find us on sahibinden".
+   Light backgrounds (stories): SHB.mount(el, {light: true}).
    Include in a reel's HTML, before the end-card element:
      <script src="../../_shared/sahibinden.js"></script>
      <script>SHB.mount(document.getElementById('end'))</script>
@@ -23,7 +24,14 @@
 #shbRes .t b{display:block;color:#fff;font-size:36px;font-weight:800}
 #shbRes .go{margin-left:auto;width:64px;height:64px;border-radius:50%;background:linear-gradient(140deg,#8DB6FF,#2E5AA6);display:grid;place-items:center;font-weight:800;font-size:34px;color:#fff}
 #shbSub{position:absolute;left:0;right:0;top:1380px;text-align:center;font-weight:600;font-size:34px;color:#DCE7FB}
-#shbSub b{color:#FFE800;font-weight:700}`;
+#shbSub b{color:#FFE800;font-weight:700}
+#shb.light #shbBg{background:radial-gradient(120% 70% at 50% 42%,#FFFFFF 0%,#EAF1FF 45%,#D3E2FF 100%)}
+#shb.light #shbK{color:#3D5A92}#shb.light #shbK b{color:#0E1E44}
+#shb.light #shbLogo{box-shadow:0 26px 60px rgba(14,30,68,.22)}
+#shb.light #shbSearch{border:2px solid #C9D8F5;box-shadow:0 18px 44px rgba(14,30,68,.16)}
+#shb.light #shbRes{background:linear-gradient(120deg,#1B3F86,#0E1E44);border-color:#2E5AA6;box-shadow:0 18px 44px rgba(14,30,68,.25)}
+#shb.light #shbSub{color:#24365F}
+#shb.light #shbSub b{color:#1C1C1C;background:#FFE800;padding:2px 12px;border-radius:8px}`;
   const html = `<div id="shbBg"></div>
     <div id="shbK">Diğer araçlarımız için<b>bizi takip edin</b></div>
     <div id="shbLogo"><span>sahibinden<i>.com</i></span></div>
@@ -38,9 +46,9 @@
   const S = (el, o) => { for (const k in o) el.style[k] = o[k]; };
   const $ = id => document.getElementById(id);
   window.SHB = {
-    mount(before) {
+    mount(before, opts = {}) {
       const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-      const d = document.createElement('div'); d.id = 'shb'; d.innerHTML = html;
+      const d = document.createElement('div'); d.id = 'shb'; if (opts.light) d.className = 'light'; d.innerHTML = html;
       before.parentNode.insertBefore(d, before);
     },
     // timings are authored for D = 2.4 s and scaled to the given length
