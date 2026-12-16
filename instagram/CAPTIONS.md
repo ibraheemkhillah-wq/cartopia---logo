@@ -182,3 +182,25 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #renaultclio #clio #satılıkaraç #istanbul
 ```
+
+## Vitrinde · Opel Corsa (فاتح)
+```
+Opel Corsa vitrinde! 🖤🚗
+
+🔹 Otomatik vites · Drive Mode
+🔹 105.644 km
+🔹 Hatchback 5 kapı · Siyah
+🔹 Dokunmatik multimedya, multifonksiyon direksiyon, hız sabitleme
+🔹 Elektronik el freni · Elektrikli camlar
+
+Şehir içinde pratik, otomatik vitesiyle konforlu bir Corsa.
+Fiyat ve ekspertiz detayları için DM'den veya WhatsApp'tan yazın. 👇
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #opelcorsa #corsa #satılıkaraç #istanbul
+```
