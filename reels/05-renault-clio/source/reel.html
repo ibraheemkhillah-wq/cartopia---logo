@@ -27,16 +27,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#03081A}
 .abs{position:absolute}
 /* shots */
 .shot{position:absolute;inset:0;overflow:hidden;display:none;background:#03081A}
-.shot .bb{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:brightness(.58) saturate(.85)}
+.shot .bb{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:brightness(.42) saturate(.8)}
 .shot .im{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
-.shot.fit .im{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 5%,#000 91%,transparent 100%)}
+.shot.fit .im{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 9%,#000 80%,transparent 100%)}
 .shot .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,8,26,.55) 0%,rgba(3,8,26,0) 22%,rgba(3,8,26,0) 52%,rgba(3,8,26,.88) 82%,rgba(3,8,26,.95) 100%)}
-#wash{inset:0;background:linear-gradient(180deg,#0B1E4E 0%,#071334 60%,#030A1E 100%);mix-blend-mode:soft-light;opacity:.9;pointer-events:none}
-#wash2{inset:0;background:#0A1A44;mix-blend-mode:color;opacity:.18;pointer-events:none}
+#wash{inset:0;background:linear-gradient(180deg,#0B1E4E 0%,#071334 60%,#030A1E 100%);mix-blend-mode:soft-light;opacity:.45;pointer-events:none}
+#wash2{inset:0;background:#0A1A44;mix-blend-mode:color;opacity:.1;pointer-events:none}
 #edge{top:-300px;width:10px;height:2520px;background:#CFE0FF;box-shadow:0 0 30px 10px rgba(110,160,255,.85),0 0 90px 30px rgba(60,110,230,.5);transform:rotate(-14deg);opacity:0}
 #tint{inset:0;background:#02060F;opacity:0}
-#vignette{inset:0;background:radial-gradient(115% 85% at 50% 45%,transparent 52%,rgba(1,4,12,.9) 100%);pointer-events:none}
-#grain{inset:-50px;opacity:.075;mix-blend-mode:overlay;pointer-events:none}
+#vignette{inset:0;background:radial-gradient(115% 85% at 50% 45%,transparent 60%,rgba(1,4,12,.7) 100%);pointer-events:none}
+#grain{inset:-50px;opacity:.04;mix-blend-mode:overlay;pointer-events:none}
 #flash{inset:0;background:#EAF1FF;opacity:0;pointer-events:none}
 #parts{inset:0;pointer-events:none}
 #bars{inset:0;pointer-events:none}
@@ -177,24 +177,26 @@ function hash(n){const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)}
    0-3.5 teaser (cut per beat) | 3.5 KARŞINIZDA | 4.0 drop: title | 5.5 stats | 7-12 features (1/s)
    12 bonus | 13 suspense, price tag drops in | 14 laser scan reveal (lands 14.8) | 16 sahibinden | 18 end card */
 const B=0.5;
-const SH=[ // every photo shown whole (fit to width) over its own blurred copy: nothing important is cropped
- {t:0.0, img:'front',   mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:0.5, img:'front34r',mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:1.0, img:'rear',    mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:1.5, img:'gear',    mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:2.0, img:'wheel',   mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:2.5, img:'rear34',  mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:3.0, img:'front34l',mode:'fit',z0:1.06,z1:1.0, yc:760,cut:'hard'},
- {t:4.0, img:'hero',    mode:'fit',z0:1.0, z1:1.05,yc:740,cut:'flash'},
- {t:5.5, img:'front34l',mode:'fit',z0:1.0, z1:1.05,yc:720,cut:'wipe'},
- {t:7.0, img:'gear',    mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:8.0, img:'wheel',   mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:9.0, img:'dash',    mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:10.0,img:'radio',   mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:11.0,img:'rear',    mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:12.0,img:'spare',   mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'wipe'},
- {t:13.0,img:'hero',    mode:'fit',z0:1.0, z1:1.05,yc:740,cut:'wipe'},
- {t:14.0,img:'front',   mode:'fit',z0:1.05,z1:1.0, yc:740,cut:'flash'},
+const SH=[
+ {t:0.0, img:'front',   fx:.5,  fy:.45, z0:1.4, z1:1.25, cut:'hard'},
+ {t:0.5, img:'front34r',fx:.49, fy:.63, z0:1.4, z1:1.25, cut:'hard'},
+ {t:1.0, img:'rear',    fx:.515,fy:.56, z0:1.4, z1:1.25, cut:'hard'},
+ {t:1.5, img:'gear',    fx:.47, fy:.55, z0:1.3, z1:1.18, cut:'hard'},
+ {t:2.0, img:'wheel',   fx:.5,  fy:.52, z0:1.3, z1:1.18, cut:'hard'},
+ {t:2.5, img:'rear34',  fx:.59, fy:.49, z0:1.4, z1:1.25, cut:'hard'},
+ {t:3.0, img:'front34l',fx:.28, fy:.58, z0:1.4, z1:1.25, cut:'hard'},
+ {t:3.5, img:null},
+ {t:4.0, img:'hero',    mode:'fit',z:1.22,yc:760,cut:'flash'},
+ {t:5.5, img:'front34l',mode:'fit',z:1.18,yc:720,cut:'wipe'},
+ {t:7.0, img:'gear',    fx:.45,fy:.5, z0:1.15,z1:1.02,cut:'wipe'},
+ {t:8.0, img:'wheel',   fx:.5, fy:.5, z0:1.15,z1:1.02,cut:'wipe'},
+ {t:9.0, img:'dash',    fx:.3, fy:.42,z0:1.15,z1:1.03,cut:'wipe'},
+ {t:10.0,img:'radio',   fx:.45,fy:.6, z0:1.12,z1:1.0, cut:'wipe'},
+ {t:11.0,img:'rear',    fx:.5, fy:.6, z0:1.12,z1:1.0, cut:'wipe'},
+ {t:12.0,img:'spare',   fx:.55,fy:.55,z0:1.1, z1:1.0, cut:'wipe'},
+ {t:13.0,img:'hero',    fx:.62,fy:.6, z0:1.0, z1:1.14,cut:'wipe'},
+ {t:14.0,img:'front',   fx:.5, fy:.55,z0:1.16,z1:1.04,cut:'flash'},
+ {t:16.0,img:null}
 ];
 const FEAT=[
  {t:7.0, rows:['Otomatik Şanzıman','Yokuş Kalkış Desteği']},
@@ -240,8 +242,7 @@ function placeShot(s,t){
   const im=s.im, w=im.naturalWidth, h=im.naturalHeight; if(!w) return;
   const life=pr(t,s.t,s.end);
   if(s.mode==='fit'){
-    const punch=s.cut==='hard'?1+.05*(1-eo(pr(t,s.t,s.t+.3))):1;
-    const z=(s.z!=null?s.z*(1+.05*eo2(life)):lerp(s.z0,s.z1,eo2(life)))*punch; const W=1080*z, sc=W/w, H=h*sc;
+    const z=s.z*(1+.05*eo2(life)); const W=1080*z, sc=W/w, H=h*sc;
     const x=540-W/2, y=s.yc-H/2;
     im.style.transform=`translate(${x}px,${y}px) scale(${sc})`;
     s.el.querySelector('.bb').style.transform=`scale(${1.05+.05*life})`;
@@ -274,11 +275,11 @@ window.render=function(t,frame){
     placeShot(s,t);
     if(s.cut==='wipe'&&t<s.t+WIPE){const w=wipePoly(eio(pr(t,s.t,s.t+WIPE)));s.el.style.clipPath=w.clip;edgeX=w.X}
     else s.el.style.clipPath='none';
-    let br=s.img==='gear'?1.35:.92, sat=.95;
+    let br=s.img==='gear'?1.5:1.14, sat=1.08;
     if(s.t===13.0) {br=.92-.5*eo2(pr(t,13.0,13.6)); sat=.7}
     if(s.t===14.0) {br=.4+.08*eo(pr(t,14.8,15.4)); sat=.75}
-    s.el.style.filter=`brightness(${br}) saturate(${sat}) contrast(1.06)`;
-    s.shade.style.opacity=s.mode==='fit'?0:(s.t<3.5?.55:1);
+    s.el.style.filter=`brightness(${br}) saturate(${sat}) contrast(1.1)`;
+    s.shade.style.opacity=s.mode==='fit'?0:(s.t<3.5?.45:.8);
   });
   if(edgeX!==null){S($('edge'),{left:(edgeX-5)+'px',opacity:1})} else $('edge').style.opacity=0;
 
