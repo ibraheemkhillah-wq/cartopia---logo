@@ -1,7 +1,7 @@
 import sys
 NAVY='#0E1E44'; BLUE='#3E6AB3'; BRIGHT='#568DF0'
-PRICE=sys.argv[1] if len(sys.argv)>1 else None
-N=7
+PRICE='1.080.000 TL'
+N=10
 SP='<svg class="sp"><use href="#sp"/></svg>'
 def eb(c): return f'<div class="eyebrow">{SP}<span>VİTRİNDE</span></div><div class="count">{c}</div>'
 def bg(img,op=.38,bl=14,pos='50% 50%'):
@@ -12,9 +12,10 @@ S.append(("O1",bg('op_34r.jpg',.4,16)+f'''
 <img src="op_34r.jpg" style="position:absolute;left:0;top:0;width:1080px;height:860px;object-fit:cover;object-position:50% 62%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%)">
 <div style="position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(180deg,rgba(14,30,68,.7),transparent);z-index:2"></div>
 {eb('KAYDIR →')}
-<div class="ttl" style="top:770px;font-size:60px;font-weight:700">Opel</div>
+<div class="ttl" style="top:760px;font-size:60px;font-weight:700">2022 Opel</div>
 <div class="mega" style="left:70px;top:820px;font-size:230px">CORSA</div>
-<div class="chips" style="top:1060px;bottom:auto"><span class="pill solid">105.644 km</span><span class="pill">Otomatik</span><span class="pill">Siyah</span></div>'''))
+<div class="desc" style="left:620px;top:785px;font-size:30px;font-weight:600;text-align:right;left:auto">1.2 T Edition · 100 hp</div>
+<div class="chips cv" style="top:1050px;bottom:auto;gap:12px"><span class="pill">105.000 km</span><span class="pill">Otomatik</span><span class="pill">Değişensiz</span><span class="pill price">1.080.000 TL</span></div>'''))
 # 2 exterior — full-bleed diagonal hero + two round insets
 S.append(("O2",bg('op_front.jpg')+f'''
 <img src="op_front.jpg" style="position:absolute;left:0;top:0;width:1080px;height:900px;object-fit:cover;object-position:50% 70%;clip-path:polygon(0 0,100% 0,100% 78%,0 100%);z-index:2">
@@ -27,7 +28,7 @@ S.append(("O2",bg('op_front.jpg')+f'''
 # 3 cockpit — full-width photo with numbered hotspots
 pins=[(209,421,1),(590,387,2),(577,698,3)]
 pn="".join(f'<div class="pin" style="left:{x}px;top:{y}px">{n}</div>' for x,y,n in pins)
-leg=[("Multifonksiyon direksiyon","Hız sabitleme · telefon · ses"),("Dokunmatik multimedya","Bluetooth · radyo · navigasyon tuşu"),("Otomatik vites","Drive Mode seçimi · elektronik el freni")]
+leg=[("Multifonksiyon direksiyon","Hız sabitleme · telefon · ses"),("Multimedya ekranı","Dokunmatik · Bluetooth · radyo"),("Otomatik vites","Sürüş modları · elektronik park freni")]
 lg="".join(f'<div><i>{i+1}</i><span><b>{a}</b>{b}</span></div>' for i,(a,b) in enumerate(leg))
 S.append(("O3",bg('op_dash.jpg',.35,12)+f'''
 <img src="op_dash.jpg" style="position:absolute;left:0;top:170px;width:1080px;height:610px;object-fit:cover;object-position:50% 60%;z-index:2">
@@ -36,7 +37,7 @@ S.append(("O3",bg('op_dash.jpg',.35,12)+f'''
 {pn}
 <div class="legend">{lg}</div>'''))
 # 4 details — 2x2 mosaic
-tiles=[('op_wheel.jpg','50% 28%','Gösterge · 105.644 km'),('op_gear.jpg','45% 50%','Otomatik vites'),('op_win.jpg','60% 55%','Elektrikli camlar'),('op_screen.jpg','50% 40%','Dokunmatik ekran')]
+tiles=[('op_wheel.jpg','50% 28%','Gösterge paneli'),('op_gear.jpg','45% 50%','Otomatik vites'),('op_win.jpg','60% 55%','Otomatik camlar'),('op_screen.jpg','50% 40%','Dokunmatik ekran')]
 tl="".join(f'<div class="tile"><img src="{im}" style="object-position:{p}"><span>{c}</span></div>' for im,p,c in tiles)
 S.append(("O4",bg('op_wheel.jpg',.34,12)+f'''
 {eb(f'4/{N}')}
@@ -51,25 +52,59 @@ S.append(("O5",bg('op_trunk.jpg',.34,12)+f'''
 <div class="desc" style="top:470px;width:300px;font-size:30px">Ferah bagaj, temiz kumaş koltuklar</div>
 <div class="tagb" style="left:600px;top:850px">Katlanır arka koltuk</div>
 <div class="tagb" style="left:600px;top:950px">Bakımlı iç mekan</div>'''))
-# 6 big numbers
+# 6 big numbers — identity
 S.append(("O6",bg('op_34l.jpg',.32,10)+f'''
 {eb(f'6/{N}')}
 <div class="desc" style="top:190px;font-weight:600">Kilometre</div>
-<div class="mega" style="left:80px;top:240px;font-size:220px">105.644</div>
+<div class="mega" style="left:80px;top:240px;font-size:220px">105.000</div>
 <div class="ttl" style="top:470px;font-size:64px;font-style:normal;font-weight:700;opacity:.9">km</div>
-<div class="big4">
+<div class="big4" style="top:580px;grid-template-columns:1fr 1fr 1fr">
+ <div><small>Model yılı</small><b>2022</b></div>
+ <div><small>Yakıt</small><b>Benzin</b></div>
  <div><small>Vites</small><b>Otomatik</b></div>
- <div><small>Kasa</small><b>Hatchback</b></div>
+ <div><small>Kasa</small><b style="font-size:38px">Hatchback 5 kapı</b></div>
+ <div><small>Çekiş</small><b>Önden</b></div>
  <div><small>Renk</small><b>Siyah</b></div>
- <div><small>Sürüş</small><b>Drive Mode</b></div>
 </div>'''))
-# 7 ticket CTA
+# 7 performance — horsepower + bars
+bars=[("0-100 km/s","10,8 sn",62),("Maksimum hız","192 km/s",80),("Yakıt tüketimi","3,9 – 5,1 lt / 100 km",45)]
+br="".join(f'<div class="bar"><div class="bl"><span>{a}</span><b>{v}</b></div><div class="bt"><i style="width:{w}%"></i></div></div>' for a,v,w in bars)
+S.append(("O7",bg('op_gear.jpg',.34,12)+f'''
+{eb(f'7/{N}')}
+<div class="desc" style="top:190px;font-weight:600">1.2 Turbo · 1199 cc</div>
+<div class="mega" style="left:80px;top:240px;font-size:260px">100<span style="font-size:110px"> hp</span></div>
+<div class="bars">{br}</div>'''))
+# 8 equipment — tag cloud
+eq=[("Çarpışma önleyici",1),("LED farlar",1),("Arka park sensörü",0),("Yokuş kalkış desteği",0),("Sürüş modları",1),("Start-Stop",0),("Multimedya ekranı",0),("Sis farları",0),("Elektronik park freni",0),("Multifonksiyonel direksiyon",0),("Otomatik kararan dikiz aynası",1),("Otomatik camlar",0),("Far yükseklik ayarı",0),("Lastik basınç sensörü",0)]
+cl="".join(f'<span class="{"hi" if h else ""}">{e}</span>' for e,h in eq)
+S.append(("O8",bg('op_dash.jpg',.34,12)+f'''
+{eb(f'8/{N}')}
+<div class="ttl" style="top:170px;font-size:84px">Donanım</div>
+<div class="desc" style="top:275px;font-size:30px">Edition paketinde öne çıkanlar</div>
+<div class="cloud">{cl}</div>'''))
+# 9 expertise — stamps + paint card
+S.append(("O9",bg('op_front.jpg',.32,10)+f'''
+{eb(f'9/{N}')}
+<div class="ttl" style="top:170px;font-size:84px">Şeffaf Ekspertiz</div>
+<div class="stamps">
+ <div><i>✓</i><b>Değişen<br>parça yok</b></div>
+ <div><i>✓</i><b>TRAMER<br>kaydı yok</b></div>
+ <div><i>✓</i><b>Şase &amp;<br>airbag hatasız</b></div>
+</div>
+<div class="paint">
+ <h4>Boya bilgisi</h4>
+ <div><i></i><span><b>Sağ arka çamurluk</b>Lokal boyalı</span></div>
+ <div><i></i><span><b>Sağ ön kapı</b>Sök-tak boyalı</span></div>
+ <div><i></i><span><b>Sağ ön &amp; orta iç direk</b>Lokal boyalı (kapıyla beraber)</span></div>
+</div>'''))
+# 10 ticket CTA
 price_html=f'<b class="pr">{PRICE}</b>' if PRICE else '<b class="pr" style="font-size:64px">Fiyat için<br>bize yazın</b>'
 S.append(("O7",bg('op_front.jpg',.3,14)+f'''
 {eb(f'{N}/{N}')}
 <img class="circ" src="op_front.jpg" style="left:290px;top:170px;width:500px;height:500px;object-position:50% 62%">
+<div class="desc" style="top:1140px;display:none"></div>
 <div class="ticket">
-  <div class="tl"><small>Opel Corsa · Otomatik</small>{price_html}</div>
+  <div class="tl"><small>2022 Opel Corsa · Otomatik</small>{price_html}<small style="margin:18px 0 0;font-size:22px;line-height:1.35">Katılım bankaları ile uygun kredi imkânı</small></div>
   <div class="tr">
     <div><small>WhatsApp</small><b>+90 555 575 50 80</b></div>
     <div><small>Sahibinden</small><b>Cartopia Başakşehir</b></div>
@@ -99,13 +134,35 @@ extra=f'''
 .big4 small{{font-size:26px;color:#596173;font-weight:500}}
 .big4 b{{font-size:46px;font-weight:900;font-style:italic}}
 .ticket{{position:absolute;left:84px;right:84px;top:720px;height:400px;display:flex;background:#fff;color:{NAVY};border-radius:36px;box-shadow:0 30px 70px rgba(10,20,48,.4);z-index:5}}
-.ticket .tl{{width:400px;padding:44px 40px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,{BRIGHT},{BLUE});color:#fff;border-radius:36px 0 0 36px}}
+.ticket .tl{{width:430px;padding:44px 40px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,{BRIGHT},{BLUE});color:#fff;border-radius:36px 0 0 36px}}
 .ticket .tl small{{font-size:24px;font-weight:600;opacity:.9;margin-bottom:14px}}
-.ticket .pr{{font-size:76px;font-weight:900;font-style:italic;line-height:1.05}}
+.ticket .pr{{font-size:56px;white-space:nowrap;font-weight:900;font-style:italic;line-height:1.05}}
 .ticket .tr{{flex:1;padding:30px 40px;display:flex;flex-direction:column;justify-content:space-around;border-left:4px dashed #C9D6EE}}
 .ticket .tr div{{display:flex;flex-direction:column}}
 .ticket .tr small{{font-size:22px;color:#596173;font-weight:500}}
 .ticket .tr b{{font-size:34px;font-weight:800}}
+.cv .pill{{font-size:26px;padding:12px 20px}}
+.cv .pill.price{{font-size:32px}}
+.bars{{position:absolute;left:84px;right:84px;top:600px;display:flex;flex-direction:column;gap:26px;z-index:5}}
+.bar{{background:rgba(255,255,255,.96);color:{NAVY};border-radius:30px;padding:26px 34px;box-shadow:0 16px 40px rgba(10,20,48,.25)}}
+.bar .bl{{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}}
+.bar .bl span{{font-size:28px;color:#596173;font-weight:500}}
+.bar .bl b{{font-size:40px;font-weight:900;font-style:italic}}
+.bar .bt{{height:14px;border-radius:7px;background:#E3EBF8}}
+.bar .bt i{{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,{BRIGHT},{BLUE})}}
+.cloud{{position:absolute;left:84px;right:84px;top:360px;display:flex;flex-wrap:wrap;gap:18px;z-index:5}}
+.cloud span{{padding:18px 28px;border-radius:999px;background:rgba(255,255,255,.95);color:{NAVY};font-size:31px;font-weight:700;box-shadow:0 10px 26px rgba(10,20,48,.22)}}
+.cloud span.hi{{background:{NAVY};color:#fff;font-size:36px;font-weight:800;font-style:italic}}
+.stamps{{position:absolute;left:84px;right:84px;top:320px;display:flex;justify-content:space-between;z-index:5}}
+.stamps div{{width:290px;height:290px;border-radius:50%;background:#fff;color:{NAVY};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:8px solid rgba(255,255,255,.5);background-clip:padding-box;box-shadow:0 20px 50px rgba(10,20,48,.3)}}
+.stamps i{{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,{BRIGHT},{BLUE});color:#fff;display:grid;place-items:center;font-style:normal;font-size:34px;font-weight:900;margin-bottom:14px}}
+.stamps b{{font-size:30px;font-weight:800;line-height:1.15}}
+.paint{{position:absolute;left:84px;right:84px;top:660px;background:rgba(14,30,68,.88);border-radius:36px;padding:30px 40px;z-index:5;box-shadow:0 20px 50px rgba(10,20,48,.3)}}
+.paint h4{{margin:0 0 14px;font-size:30px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}}
+.paint div{{display:flex;align-items:center;gap:22px;padding:16px 0;border-top:2px solid rgba(255,255,255,.12)}}
+.paint i{{flex:none;width:22px;height:22px;border-radius:50%;background:#F5A623}}
+.paint span{{display:flex;flex-direction:column;font-size:27px;opacity:.95}}
+.paint b{{font-size:34px;font-weight:800}}
 '''
 out=[src+extra+'</style></head><body>\n<svg width="0" height="0" style="position:absolute"><symbol id="sp" viewBox="0 0 24 24"><path d="M12 0C12.9 6.6 17.4 11.1 24 12 17.4 12.9 12.9 17.4 12 24 11.1 17.4 6.6 12.9 0 12 6.6 11.1 11.1 6.6 12 0Z" fill="currentColor"/></symbol></svg>']
 for sid,body in S:

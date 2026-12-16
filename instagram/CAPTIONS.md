@@ -183,18 +183,22 @@ Cartopia | Hızlı Satış, Garantili Alış!
 #cartopia #renaultclio #clio #satılıkaraç #istanbul
 ```
 
-## Vitrinde · Opel Corsa (فاتح)
+## Vitrinde · 2022 Opel Corsa 1.2 T Edition (فاتح)
 ```
-Opel Corsa vitrinde! 🖤🚗
+2022 Opel Corsa vitrinde! 🖤🚗
 
-🔹 Otomatik vites · Drive Mode
-🔹 105.644 km
-🔹 Hatchback 5 kapı · Siyah
-🔹 Dokunmatik multimedya, multifonksiyon direksiyon, hız sabitleme
-🔹 Elektronik el freni · Elektrikli camlar
+🔹 1.2 Turbo Edition · 100 hp · Benzin
+🔹 Otomatik vites · Sürüş modları
+🔹 105.000 km · Değişensiz · Tramersiz
+🔹 Çarpışma önleyici, LED farlar, arka park sensörü
+🔹 Otomatik kararan dikiz aynası, lastik basınç sensörü, Start-Stop
 
-Şehir içinde pratik, otomatik vitesiyle konforlu bir Corsa.
-Fiyat ve ekspertiz detayları için DM'den veya WhatsApp'tan yazın. 👇
+💰 Fiyat: 1.080.000 TL
+🏦 Katılım bankaları aracılığıyla uygun kredi imkânı
+
+Ekspertiz bilgisi şeffaf: sağ arka çamurluk lokal boyalı, sağ ön kapı sök-tak boyalı, sağ ön ve orta iç direk lokal boyalı (kapıyla beraber). Şase ve airbag hatasız, TRAMER kaydı yok.
+
+Test sürüşü için DM'den veya WhatsApp'tan yazın. 👇
 
 ━━━━━━━━━━
 Cartopia | Hızlı Satış, Garantili Alış!
