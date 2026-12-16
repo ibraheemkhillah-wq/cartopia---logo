@@ -35,3 +35,6 @@
 - كل صورة **2160×2700** (ضعف 1080×1350)، والقص بالنشر 4:5.
 - كل بوست بمجلد لحاله، ومعه صورة الأغلفة جنب بعض، وشكلهم على صفحة الإنستغرام.
 - كل شي بينحفظ هون بالريبو.
+
+## Sahibinden her zaman görünür olmalı
+- Son slaytta (fiyat/iletişim) Sahibinden mağazası düz yazı olarak değil, Sahibinden kimliğiyle ayrı bir **sarı blok** olarak gösterilir: zemin #FFE800, koyu metin, «Sahibinden'de mağazamız · Cartopia Başakşehir» + siyah üzerine sarı «sahibinden.com» rozeti.
