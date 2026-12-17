@@ -208,3 +208,30 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #opelcorsa #corsa #satılıkaraç #istanbul
 ```
+
+## Vitrinde · 2021 Dacia Duster 1.3 TCe Comfort (فاتح)
+```
+2021 Dacia Duster vitrinde! 🚙✨
+
+🔹 1.3 TCe Comfort · 150 hp · Benzin
+🔹 Otomatik şanzıman · SUV 5 kapı
+🔹 105.000 km · Değişensiz
+🔹 Tablet ekran multimedya + Apple CarPlay, geri görüş kamerası
+🔹 Hız sabitleme & sınırlama, LED farlar, yokuş kalkış desteği, Eco mod
+🎁 Tavan bagaj kutusu HEDİYE!
+
+💰 Fiyat: 1.055.000 TL
+🏦 Katılım bankaları aracılığıyla uygun kredi imkânı
+
+Ekspertiz bilgisi şeffaf: ön kaput sök-tak, sol ön kapı lokal boyalı sök-tak, sol ön çamurluk boyalı sök-tak. Şase ve airbag hatasız, TRAMER 12.656 TL.
+
+Test sürüşü için DM'den veya WhatsApp'tan yazın. 👇
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #daciaduster #duster #satılıkaraç #istanbul
+```
