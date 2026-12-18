@@ -1,6 +1,6 @@
 NAVY='#0E1E44'; BLUE='#3E6AB3'; BRIGHT='#568DF0'
 import sys
-BG=sys.argv[1] if len(sys.argv)>1 else 'ny_bg.jpg'
+BG=sys.argv[1] if len(sys.argv)>1 else 'ny_bg2.jpg'
 SP='<svg class="sp"><use href="#sp"/></svg>'
 def star(x,y,s,c,o=1): return f'<svg style="position:absolute;left:{x}px;top:{y}px;width:{s}px;height:{s}px;color:{c};opacity:{o}"><use href="#sp"/></svg>'
 drums=''.join(f'<div class="dr"><b>{d}</b></div>' for d in '202')
