@@ -259,3 +259,21 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #lokalboya #ekspertiz #ikincielaraba #istanbul
 ```
+
+## Yeni Yıl 2027 · Tebrik (الأفتح)
+```
+Sayaç yeni yıla döndü: 2027! 🎉
+
+2026'da bize güvenen, aracını bizden alan, bize satan ve bizi takip eden herkese gönülden teşekkür ederiz. 💙
+
+Yeni yılda yeni kilometreler, hep açık yollar ve bol şans dileriz.
+Mutlu Yıllar! ✨
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #mutluyıllar #yeniyıl2027 #2027 #istanbul
+```
