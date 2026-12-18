@@ -38,3 +38,6 @@
 
 ## Sahibinden her zaman görünür olmalı
 - Son slaytta (fiyat/iletişim) Sahibinden mağazası düz yazı olarak değil, Sahibinden kimliğiyle ayrı bir **sarı blok** olarak gösterilir: zemin #FFE800, koyu metin, «Sahibinden'de mağazamız · Cartopia Başakşehir» + siyah üzerine sarı «sahibinden.com» rozeti.
+
+## Eğitici post kapakları
+- Şeffaf Rapor / bilgi postlarının kapağında kendi araç fotoğraflarımızı kullanma: onlar Vitrinde postları ve reels için. Kapakta konuyu anlatan bir görsel kullan (ör. Lokal boya → boya tabancası + maskelenmiş küçük alan).

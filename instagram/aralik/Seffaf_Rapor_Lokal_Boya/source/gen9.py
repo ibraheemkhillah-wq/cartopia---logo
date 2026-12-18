@@ -13,9 +13,10 @@ def door(mode,w=240):
 S=[]
 # 1 cover
 S.append(("L1",f'''<div class="bgS"></div>
-<img src="op_34l.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;filter:blur(14px) saturate(.55) brightness(1.45);transform:scale(1.08)">
-<img class="fadeimg" src="op_34l.jpg" style="top:460px;height:800px;object-position:50% 62%">
-<div class="ghostN" style="right:30px;top:60px;font-size:360px">L</div>
+<img src="lb_cover.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;filter:saturate(.9) brightness(1.04)">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(227,237,253,.97) 0%,rgba(227,237,253,.9) 24%,rgba(227,237,253,0) 44%,rgba(227,237,253,0) 76%,rgba(227,237,253,.92) 92%)"></div>
+<div style="position:absolute;left:740px;top:455px;width:240px;height:510px;border:5px dashed {ORG};border-radius:26px"></div>
+<div style="position:absolute;left:700px;top:985px;background:{ORG};color:#fff;font:800 30px Poppins;padding:12px 26px;border-radius:40px;box-shadow:0 8px 24px rgba(0,0,0,.18)">Lokal boya alanı</div>
 {eb('KAYDIR →')}
 <h1 class="nv" style="top:170px;font-size:112px">Lokal boya<br><span style="color:{BLUE}">ne demek?</span></h1>
 <div class="chips" style="bottom:200px"><span class="pill wt">İlanlarda en çok sorulan terim</span></div>'''))
@@ -58,13 +59,27 @@ S.append(("L6",f'''<div class="bgS"></div>
 <img src="d_showroom.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%;opacity:.5;filter:saturate(.6) brightness(1.35)">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(236,243,255,.95) 0%,rgba(236,243,255,.75) 50%,rgba(236,243,255,.3) 80%,rgba(236,243,255,.9) 100%)"></div>
 {eb(f'{N}/{N}')}
-<h1 class="nv" style="top:220px;font-size:84px">Cartopia'da<br><span style="color:{BLUE}">en küçük boya bile<br>ilanda yazılı.</span></h1>
-<p class="dsc" style="top:560px">Araç almadan önce ekspertiz raporunu birlikte okuyalım.</p>
-<div class="chips" style="top:700px;bottom:auto"><span class="pill dk">Kaydet</span><span class="pill wt">Paylaş</span><span class="pill wt">DM'den sor</span></div>'''))
+<h1 class="nv" style="top:200px;font-size:84px">Cartopia'da<br><span style="color:{BLUE}">en küçük boya bile<br>ilanda yazılı.</span></h1>
+<p class="dsc" style="top:540px">Araç almadan önce ekspertiz raporunu birlikte okuyalım.</p>
+<div class="chips" style="top:670px;bottom:auto"><span class="pill dk">Kaydet</span><span class="pill wt">Paylaş</span><span class="pill wt">DM'den sor</span></div>
+<div class="sbn2">
+  <div class="sbt"><span>Tüm araçlarımız Sahibinden'de!</span><div class="sbm">sahibinden<span>.com</span></div></div>
+  <div class="sbb"><small>Mağazamızı ziyaret edin</small><b>Cartopia Başakşehir</b><em>Aramaya "Cartopia" yazmanız yeterli</em></div>
+</div>'''))
 
 src=open('row2.html').read().split('</style>')[0]
 extra=f'''
 .dsc b{{color:{NAVY}}}
+.sbn2{{position:absolute;left:84px;right:84px;top:790px;height:340px;border-radius:36px;background:#FFE800;color:#1C1C1C;padding:30px 40px;display:flex;flex-direction:column;justify-content:space-between;z-index:5;box-shadow:0 24px 60px rgba(14,30,68,.28)}}
+.sbt{{display:flex;align-items:center;justify-content:space-between}}
+.sbt>span{{font-size:30px;font-weight:800}}
+.sbm{{background:#1C1C1C;color:#FFE800;font-size:34px;font-weight:800;padding:14px 24px;border-radius:16px}}
+.sbm span{{font-weight:500;opacity:.85}}
+.sbb{{display:flex;flex-direction:column}}
+.sbb small{{font-size:26px;font-weight:600;opacity:.7}}
+.sbb b{{font-size:64px;font-weight:900;font-style:italic;line-height:1.1}}
+.sbb em{{font-style:normal;font-size:26px;font-weight:600;opacity:.75;margin-top:6px}}
+
 .defbig{{position:absolute;left:84px;right:84px;top:300px;background:#fff;border-radius:36px;padding:40px 44px;font-size:44px;line-height:1.3;font-weight:600;color:{NAVY};box-shadow:0 20px 50px rgba(14,30,68,.16)}}
 .defbig b{{color:{BLUE};font-weight:900;font-style:italic}}
 .flow{{position:absolute;left:84px;right:84px;top:600px;display:flex;flex-direction:column;gap:20px}}
