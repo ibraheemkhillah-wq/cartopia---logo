@@ -235,3 +235,27 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #daciaduster #duster #satılıkaraç #istanbul
 ```
+
+## Şeffaf Rapor · Lokal boya ne demek? (الأفتح)
+```
+İlanlarda sık gördüğünüz "lokal boyalı" ne demek? 🎨🔍
+
+✅ Lokal boya: Parçanın tamamı değil, sadece hasarlı küçük bölgesi boyanır.
+🟠 Lokal boyalı → fiyata çok az etki
+🔵 Boyalı (komple) → orta etki
+🔴 Değişen → en çok etki
+
+Önemli olan şase ve airbag'in hatasız olması.
+
+Biz en küçük boyayı bile ilanda açıkça yazıyoruz. Araç almadan önce ekspertiz raporunu birlikte okuyalım. 🤝
+
+Kaydet, araç alırken işine yarayacak! 📌
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #lokalboya #ekspertiz #ikincielaraba #istanbul
+```
