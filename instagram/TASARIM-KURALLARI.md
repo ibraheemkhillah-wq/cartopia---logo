@@ -41,3 +41,7 @@
 
 ## Eğitici post kapakları
 - Şeffaf Rapor / bilgi postlarının kapağında kendi araç fotoğraflarımızı kullanma: onlar Vitrinde postları ve reels için. Kapakta konuyu anlatan bir görsel kullan (ör. Lokal boya → boya tabancası + maskelenmiş küçük alan).
+
+## Satıldı (تم البيع): تصميم ثابت
+- لما المستخدم يقول "ساتلدي" مع اسم سيارة، منستعمل نفس التصميم المعتمد بدون تغيير: `instagram/sablonlar/satildi/` (شوف README هناك).
+- دايماً منطلع بوست وستوري مع بعض، والكابشن بنفس القالب.
