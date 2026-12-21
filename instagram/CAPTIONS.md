@@ -277,3 +277,22 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #mutluyıllar #yeniyıl2027 #2027 #istanbul
 ```
+
+## Satıldı · 2021 Dacia Duster (فاتح)
+```
+SATILDI! ✅🔑
+
+2021 Dacia Duster 1.3 TCe Otomatik yeni sahibine kavuştu.
+Yeni sahibine hayırlı olsun, nice güzel kilometrelere! 🚗💙
+
+Aracınızı satmak mı istiyorsunuz? Ekspertizli, şeffaf ve hızlı süreç için bize yazın.
+Sıradaki satış sizin aracınız olsun!
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #satıldı #daciaduster #ikincielaraba #istanbul
+```
