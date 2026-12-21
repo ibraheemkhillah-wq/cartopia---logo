@@ -26,7 +26,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 #stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:P,sans-serif;color:#fff;background:#02050E}
 .abs{position:absolute}
 .shot{position:absolute;inset:0;overflow:hidden;display:none}
-.shot .im{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.shot .bb{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:brightness(.55) saturate(.95)}
+.shot .im{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 7%,#000 90%,transparent 100%)}
 .shot .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,5,14,.6) 0%,rgba(2,5,14,0) 20%,rgba(2,5,14,0) 55%,rgba(2,5,14,.85) 85%,rgba(2,5,14,.95) 100%)}
 #wash{inset:0;background:linear-gradient(180deg,#0B1E4E 0%,#071334 60%,#030A1E 100%);mix-blend-mode:soft-light;opacity:.4;pointer-events:none}
 #vignette{inset:0;background:radial-gradient(115% 85% at 50% 45%,transparent 60%,rgba(1,4,12,.7) 100%);pointer-events:none}
@@ -54,8 +55,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 #ttl .r{height:3px;width:420px;margin:18px 0 18px auto;background:linear-gradient(90deg,transparent,#8DB6FF);transform-origin:100% 50%}
 #ttl .c{font-weight:600;font-size:36px;letter-spacing:.06em;color:#DCE7FB}
 /* spec sheet */
-#spec{left:72px;right:72px;top:1040px}
-#spec .row{display:flex;align-items:baseline;height:94px}
+#spec{left:72px;right:72px;top:1110px}
+#spec .row{display:flex;align-items:baseline;height:86px}
 #spec .k{font-weight:700;font-size:27px;letter-spacing:.26em;color:#9FB6E4;white-space:nowrap}
 #spec .d{flex:1;margin:0 20px;border-bottom:3px dotted rgba(150,190,255,.45);transform-origin:0 50%}
 #spec .v{font-weight:800;font-style:italic;font-size:54px;white-space:nowrap}
@@ -73,6 +74,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 /* bonus stamp */
 #stamp{left:270px;top:720px;width:540px;height:540px}
 #bchip{left:0;right:0;top:600px;text-align:center}
+#bsub{left:0;right:0;top:1300px;text-align:center;font-weight:700;font-style:italic;font-size:44px;color:#DCE7FB;text-shadow:0 6px 30px rgba(0,0,0,.7)}
 #bchip span{display:inline-block;font-weight:800;font-size:30px;letter-spacing:.3em;padding:12px 30px 12px 40px;border-radius:999px;background:#fff;color:#0E1E44}
 /* envelope reveal */
 #sus{left:0;right:0;top:330px;text-align:center}
@@ -125,6 +127,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
     <div class="row"><span class="k">MOTOR</span><span class="d"></span><span class="v">1.0 TCe · 90<small>HP</small></span></div>
     <div class="row"><span class="k">ŞANZIMAN</span><span class="d"></span><span class="v">Otomatik</span></div>
     <div class="row"><span class="k">YAKIT</span><span class="d"></span><span class="v">Benzin</span></div>
+    <div class="row"><span class="k">RENK</span><span class="d"></span><span class="v">Mavi</span></div>
   </div>
 
   <div id="chap" class="abs"><div class="n">01</div><div class="t">Şanzıman</div><div class="bar"></div></div>
@@ -134,6 +137,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 
   <div id="bchip" class="abs"><span>BONUS</span></div>
   <canvas id="stamp" class="abs" width="540" height="540"></canvas>
+  <div id="bsub" class="abs">Servis garantisi devam ediyor</div>
 
   <div id="sus" class="abs"><div class="a">Fiyatı mı?</div><div class="b">Bu zarfta.</div></div>
   <div id="priceGlow" class="abs"></div>
@@ -164,7 +168,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 <script src="../../_shared/sahibinden.js"></script>
 <script>
 SHB.mount(document.getElementById('end'));
-window.DUR=25.0;
+window.DUR=29.5;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const pr=(t,a,b)=>cl((t-a)/(b-a));
@@ -178,39 +182,41 @@ const S=(el,o)=>{for(const k in o) el.style[k]=o[k]};
 function hash(n){const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)}
 
 /* "CARTOPIA DOSYASI" — editorial annotated tour. 90 BPM: beat 0.667 s, bar 2.667 s (bars anchored at 2.0).
-   0-2.0 triptych shutter opens on the hero, outlined CLIO slides in | 2.0 title (hit) | 4.667 spec sheet
-   7.333 / 10.0 / 12.667 / 15.333 four chapters, blinds transition, two annotated hotspots each
-   18.0 bonus stamp (impact 18.33) | 19.333 envelope: seal cracks 20.0, flap opens, card lands 20.667
-   22.0 sahibinden | 23.667 end card, fade 24.6-25 */
-const BT=2/3, C0=7.3333, CL=BT*4;
+   Photos are shown wide (most of the frame visible) over a blurred copy of themselves, not cropped full-bleed.
+   0-2.0 triptych shutter opens on the hero | 2.0 title (hit)
+   4.667 / 7.333 / 10.0 / 12.667 four chapters, blinds transition, two annotated hotspots each
+   15.333 spec sheet (numbers) | 19.333 bonus: service-warranty stamp (impact 19.667)
+   22.0 envelope: seal cracks 23.333, flap opens, card lands 24.0, held to 26.0 | 26.0 sahibinden | 28.0 end card, fade 29.1-29.5 */
+const BT=2/3, C0=4.6667, CL=BT*4;
 const SH=[
- {t:0.0,    img:'hero',    fx:.47,fy:.55,z0:1.18,z1:1.02,cut:'tri'},
- {t:4.6667, img:'cluster', fx:.55,fy:.4, z0:1.15,z1:1.04,cut:'zoom'},
- {t:C0,     img:'gear',    fx:.47,fy:.5, z0:1.12,z1:1.0, cut:'blinds'},
- {t:C0+CL,  img:'screen',  fx:.3, fy:.4, z0:1.08,z1:1.0, cut:'blinds'},
- {t:C0+2*CL,img:'rear34r', fx:.4, fy:.5, z0:1.08,z1:1.0, cut:'blinds'},
- {t:C0+3*CL,img:'front34', fx:.6, fy:.5, z0:1.08,z1:1.0, cut:'blinds'},
- {t:18.0,   img:'dash',    fx:.5, fy:.4, z0:1.15,z1:1.04,cut:'zoom'},
- {t:19.3333,img:'hero',    fx:.47,fy:.55,z0:1.2, z1:1.08,cut:'zoom'},
- {t:22.0,   img:null}
+ {t:0.0,    img:'hero',    fx:.47,z:1.32,yc:860, cut:'tri'},
+ {t:C0,     img:'gear',    fx:.47,z:1.3, yc:920, cut:'blinds'},
+ {t:C0+CL,  img:'screen',  fx:.3, z:1.25,yc:900, cut:'blinds'},
+ {t:C0+2*CL,img:'rear34r', fx:.45,z:1.25,yc:900, cut:'blinds'},
+ {t:C0+3*CL,img:'front34', fx:.55,z:1.25,yc:900, cut:'blinds'},
+ {t:15.3333,img:'cluster', fx:.55,z:1.2, yc:720, cut:'zoom'},
+ {t:19.3333,img:'dash',    fx:.5, z:1.25,yc:900, cut:'zoom'},
+ {t:22.0,   img:'hero',    fx:.47,z:1.32,yc:860, cut:'zoom'},
+ {t:26.0,   img:null}
 ];
 /* hotspots: u,v = point in the photo; lx,ly = label anchor on screen; side = which way the label extends */
 const CH=[
- {n:'01',t:'Şanzıman', hs:[{u:.455,v:.70,lx:420,ly:1420,side:'r',a:'Otomatik Şanzıman',b:'P · R · N · D · L'},
-                           {u:.47,v:.30,lx:520,ly:720,side:'r',a:'Zahmetsiz Sürüş',b:'Yokuş kalkış desteği'}]},
- {n:'02',t:'Teknoloji',hs:[{u:.40,v:.25,lx:560,ly:1000,side:'r',a:'Apple CarPlay',b:'Multimedya ekranı'},
-                           {u:.15,v:.47,lx:300,ly:1380,side:'r',a:'Anahtarsız Çalıştırma',b:'Start-Stop sistemi'}]},
- {n:'03',t:'Güvenlik', hs:[{u:.28,v:.60,lx:330,ly:880,side:'r',a:'Geri Görüş Kamerası',b:'Park asistanı'},
-                           {u:.40,v:.80,lx:470,ly:1400,side:'l',a:'Arka Park Sensörü',b:'ABS · ESP · Airbag'}]},
- {n:'04',t:'Tasarım',  hs:[{u:.59,v:.63,lx:120,ly:1420,side:'r',a:'LED Farlar',b:'Gündüz LED + LED sis'},
+ {n:'01',t:'Şanzıman', hs:[{u:.455,v:.70,lx:430,ly:1480,side:'r',a:'Otomatik Şanzıman',b:'P · R · N · D · L'},
+                           {u:.47,v:.30,lx:520,ly:620,side:'r',a:'Zahmetsiz Sürüş',b:'Yokuş kalkış desteği'}]},
+ {n:'02',t:'Teknoloji',hs:[{u:.40,v:.25,lx:520,ly:1010,side:'r',a:'Apple CarPlay',b:'Multimedya ekranı'},
+                           {u:.15,v:.47,lx:300,ly:1480,side:'r',a:'Anahtarsız Çalıştırma',b:'Start-Stop sistemi'}]},
+ {n:'03',t:'Güvenlik', hs:[{u:.28,v:.60,lx:400,ly:560,side:'r',a:'Geri Görüş Kamerası',b:'Park asistanı'},
+                           {u:.40,v:.80,lx:470,ly:1500,side:'r',a:'Arka Park Sensörü',b:'ABS · ESP · Airbag'}]},
+ {n:'04',t:'Tasarım',  hs:[{u:.59,v:.63,lx:120,ly:1500,side:'r',a:'LED Farlar',b:'Gündüz LED + LED sis'},
                            {u:.77,v:.43,lx:560,ly:600,side:'l',a:'Katlanır Aynalar',b:'Siyah ayna kapakları'}]},
 ];
-const SEC=[[0,'DOSYA Nº 07'],[2.0,'YENİ GELEN'],[4.6667,'TEKNİK DOSYA'],[C0,'01 · ŞANZIMAN'],[C0+CL,'02 · TEKNOLOJİ'],[C0+2*CL,'03 · GÜVENLİK'],[C0+3*CL,'04 · TASARIM'],[18.0,'BONUS'],[19.3333,'FİYAT'],[22.0,'MAĞAZAMIZ'],[23.6667,'CARTOPIA']];
+const SEC=[[0,'DOSYA Nº 07'],[2.0,'YENİ GELEN'],[C0,'01 · ŞANZIMAN'],[C0+CL,'02 · TEKNOLOJİ'],[C0+2*CL,'03 · GÜVENLİK'],[C0+3*CL,'04 · TASARIM'],[15.3333,'TEKNİK DOSYA'],[19.3333,'BONUS'],[22.0,'FİYAT'],[26.0,'MAĞAZAMIZ'],[28.0,'CARTOPIA']];
 
 SH.forEach((s,i)=>{
   s.end=i<SH.length-1?SH[i+1].t:99;
   if(!s.img) return;
   const d=document.createElement('div');d.className='shot';d.style.zIndex=i;
+  const bb=document.createElement('div');bb.className='bb';bb.style.backgroundImage=`url(photos/blur/${s.img}.jpg)`;d.appendChild(bb);s.bb=bb;
   const im=document.createElement('img');im.className='im';im.src=`photos/${s.img}.jpg`;d.appendChild(im);
   const sh=document.createElement('div');sh.className='sh';d.appendChild(sh);
   $('shots').appendChild(d);s.el=d;s.im=im;s.shade=sh;
@@ -233,12 +239,12 @@ function burst(t,t0,cx,cy,cols,spd=.55){
 function placeShot(s,t,m){
   const im=s.im, w=im.naturalWidth, h=im.naturalHeight; if(!w) return;
   const life=pr(t,s.t,s.end);
-  const z=lerp(s.z0,s.z1,eo2(life));
-  const sc=Math.max(1080/w,1920/h)*z, W=w*sc, H=h*sc;
-  let x=cl(540-s.fx*W,1080-W,0), y=cl(960-s.fy*H,1920-H,0);
+  const W0=1080*s.z*(1+.045*eo2(life)); const sc=W0/w, W=W0, H=h*sc;
+  let x=cl(540-s.fx*W,1080-W,0), y=s.yc-H/2;
   x=540+(x-540)*m; y=960+(y-960)*m;
   s.X=x; s.Y=y; s.SC=sc*m; s.W=w; s.H=h;
   im.style.transform=`translate(${x}px,${y}px) scale(${sc*m})`;
+  s.bb.style.transform=`scale(${(1.05+.05*life)*m})`;
 }
 const toScr=(s,u,v)=>[s.X+u*s.W*s.SC, s.Y+v*s.H*s.SC];
 const TR={zoom:.5,blinds:.5,tri:0};
@@ -257,7 +263,7 @@ function triPath(t){
 }
 
 /* stamp canvas */
-(function(){const c=$('stamp').getContext('2d'),X=270,Y=270;
+function drawStamp(){const c=$('stamp').getContext('2d'),X=270,Y=270; c.clearRect(0,0,540,540);
   c.fillStyle='rgba(8,20,52,.72)'; c.beginPath(); c.arc(X,Y,250,0,7); c.fill();
   c.strokeStyle='#CFE0FF'; c.lineWidth=8; c.beginPath(); c.arc(X,Y,250,0,7); c.stroke();
   c.lineWidth=3; c.beginPath(); c.arc(X,Y,232,0,7); c.stroke(); c.beginPath(); c.arc(X,Y,160,0,7); c.stroke();
@@ -266,11 +272,12 @@ function triPath(t){
   ch.forEach((L,i)=>{const a=-Math.PI/2+i/ch.length*Math.PI*2; c.save(); c.translate(X+Math.cos(a)*197,Y+Math.sin(a)*197); c.rotate(a+Math.PI/2); c.fillText(L,0,0); c.restore()});
   c.fillStyle='#FFFFFF'; c.font='italic 900 64px P'; c.fillText('SERVİS',X,Y-30);
   const g=c.createLinearGradient(X-140,0,X+140,0); g.addColorStop(0,'#CFE0FF'); g.addColorStop(1,'#6EA0FF'); c.fillStyle=g; c.font='italic 900 56px P'; c.fillText('GARANTİLİ',X,Y+36);
-})();
+}
+let stampDrawn=false;
 
 window.render=function(t,frame){
   grain(frame||0); pc.clearRect(0,0,1080,1920); lc.clearRect(0,0,1080,1920);
-  let sh=0; for(const [tt,amp] of [[2.0,22],[18.3333,26],[20.6667,24],[22.0,8],[23.6667,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
+  let sh=0; for(const [tt,amp] of [[2.0,22],[19.6667,26],[24.0,24],[26.0,8],[28.0,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
   $('stage').style.transform=`translate(${sh*.5}px,${sh}px)`;
 
   /* shots */
@@ -289,20 +296,20 @@ window.render=function(t,frame){
     else if(s.cut==='tri'&&t<2.0) s.el.style.clipPath=`path('${triPath(t)}')`;
     else s.el.style.clipPath='none';
     let br=s.img==='gear'?1.5:1.14, sat=1.08;
-    if(s.t===19.3333){br=.95-.55*eo2(pr(t,19.4,20.0)); sat=.75}
+    if(s.t===22.0){br=.95-.55*eo2(pr(t,22.05,22.7)); sat=.75}
     s.el.style.filter=`brightness(${br}) saturate(${sat}) contrast(1.1)`;
-    s.shade.style.opacity=s.img==='cluster'?1:(s.t>=C0&&s.t<18?.55:.8);
+    s.shade.style.opacity=s.img==='cluster'?1:.6;
   });
-  $('dim').style.opacity=t>=4.6667&&t<7.3333?.55*eo(pr(t,4.8,5.2))*(1-pr(t,7.1,7.33)):0;
+  $('dim').style.opacity=t>=15.3333&&t<19.3333?.45*eo(pr(t,15.45,15.85))*(1-pr(t,19.1,19.33)):0;
 
   /* flash */
   let fl=0; const fx=(tt,a,k)=>t>=tt?a*Math.exp(-(t-tt)*k):0;
-  fl=Math.max(fx(2.0,.7,7),fx(4.6667,.3,9),fx(18.0,.3,9),fx(20.6667,.75,6),fx(22.0,.4,7),fx(23.6667,.5,7));
+  fl=Math.max(fx(2.0,.7,7),fx(15.3333,.3,9),fx(19.3333,.3,9),fx(24.0,.75,6),fx(26.0,.4,7),fx(28.0,.5,7));
   for(let i=0;i<3;i++) fl=Math.max(fl,fx(i*.3333,.12,12));
   $('flash').style.opacity=fl;
 
   /* frame */
-  const frOut=t>=23.6667?1-eo(pr(t,23.6667,23.95)):1;
+  const frOut=t>=28.0?1-eo(pr(t,28.0,28.3)):1;
   S($('top'),{opacity:Math.min(eo(pr(t,.1,.6)),1)*frOut});
   S($('foot'),{opacity:eo(pr(t,.2,.8))*frOut});
   $('foot').querySelector('.line').style.transform=`scaleX(${eo(pr(t,.2,1.1))})`;
@@ -326,8 +333,8 @@ window.render=function(t,frame){
      S(c,{opacity:eo(pr(t,2.6,3.0)),transform:`translateY(${(1-eo(pr(t,2.6,3.0)))*24}px)`});}}
 
   /* spec sheet 4.667-7.333: one row per half beat */
-  {const on=t>=4.75&&t<7.35; S($('spec'),{display:on?'block':'none'});
-   if(on){[...$('spec').children].forEach((row,i)=>{const t0=5.0+i*.3333; const k=eo(pr(t,t0,t0+.3)), out=eio(pr(t,7.05+i*.03,7.3));
+  {const on=t>=15.4&&t<19.35; S($('spec'),{display:on?'block':'none'});
+   if(on){[...$('spec').children].forEach((row,i)=>{const t0=15.6667+i*.5; const k=eo(pr(t,t0,t0+.3)), out=eio(pr(t,19.05+i*.03,19.33));
      S(row,{opacity:k*(1-out),transform:`translateY(${(1-k)*30-out*30}px)`});
      row.querySelector('.d').style.transform=`scaleX(${eo(pr(t,t0+.05,t0+.4))})`;
      S(row.querySelector('.v'),{opacity:eo(pr(t,t0+.15,t0+.4)),transform:`translateX(${(1-eo(pr(t,t0+.15,t0+.45)))*40}px)`});})}}
@@ -338,7 +345,7 @@ window.render=function(t,frame){
   S($('chap'),{display:chOn?'block':'none'});
   ['hs0','hs1','lab0','lab1'].forEach(id=>$(id).style.display=chOn?'block':'none');
   $('ann').style.display=chOn?'block':'none';
-  if(chOn){const C=CH[ci], c0=C0+ci*CL, d=t-c0, s=SH[2+ci], out=eio(pr(d,2.38,2.62));
+  if(chOn){const C=CH[ci], c0=C0+ci*CL, d=t-c0, s=SH[1+ci], out=eio(pr(d,2.38,2.62));
     const q=$('chap'); q.querySelector('.n').textContent=C.n; q.querySelector('.t').textContent=C.t;
     const nk=eo(pr(d,.25,.6)); S(q.querySelector('.n'),{opacity:nk*(1-out),transform:`translateY(${(1-nk)*-50}px)`});
     const tk=eo(pr(d,.35,.7)); S(q.querySelector('.t'),{opacity:tk*(1-out),transform:`translateX(${(1-tk)*-80}px)`});
@@ -360,56 +367,58 @@ window.render=function(t,frame){
     });
   }
 
-  /* bonus stamp 18.0-19.333 */
-  {const on=t>=18.0&&t<19.35; S($('stamp'),{display:on?'block':'none'}); S($('bchip'),{display:on?'block':'none'});
-   if(on){const k=ein(pr(t,18.08,18.3333)), out=eio(pr(t,19.1,19.33));
-     S($('stamp'),{opacity:cl(pr(t,18.08,18.2))*(1-out),transform:`scale(${2.3-1.3*k+(t>=18.3333?.04*Math.exp(-(t-18.3333)*10):0)}) rotate(${-28+18*k}deg)`,filter:`drop-shadow(0 ${30*k}px ${40*k}px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(110,160,255,${.5*k}))`});
-     const ck=back(pr(t,18.45,18.75)); S($('bchip'),{opacity:cl(ck)*(1-out),transform:`translateY(${(1-cl(ck,0,1.1))*30}px)`});
-     burst(t,18.3333,540,990,['#CFE0FF','#8DB6FF'],.35);}}
+  /* bonus stamp 19.333-22.0 */
+  {const on=t>=19.3333&&t<22.0; ['stamp','bchip','bsub'].forEach(id=>S($(id),{display:on?'block':'none'}));
+   if(on&&!stampDrawn){drawStamp();stampDrawn=true}
+   if(on){const k=ein(pr(t,19.42,19.6667)), out=eio(pr(t,21.7,21.97));
+     S($('stamp'),{opacity:cl(pr(t,19.42,19.54))*(1-out),transform:`scale(${2.3-1.3*k+(t>=19.6667?.04*Math.exp(-(t-19.6667)*10):0)}) rotate(${-28+18*k}deg)`,filter:`drop-shadow(0 ${30*k}px ${40*k}px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(110,160,255,${.5*k}))`});
+     const ck=back(pr(t,19.8,20.1)); S($('bchip'),{opacity:cl(ck)*(1-out),transform:`translateY(${(1-cl(ck,0,1.1))*30}px)`});
+     const sk=eo(pr(t,20.15,20.6)); S($('bsub'),{opacity:sk*(1-out),transform:`translateY(${(1-sk)*30}px)`,letterSpacing:(.02+.06*(1-sk))+'em'});
+     burst(t,19.6667,540,990,['#CFE0FF','#8DB6FF'],.35);}}
 
   /* envelope 19.333-22.0 */
-  {const suOn=t>=19.4&&t<20.4; S($('sus'),{display:suOn?'block':'none'});
+  {const suOn=t>=22.05&&t<23.45; S($('sus'),{display:suOn?'block':'none'});
    if(suOn){const a=$('sus').querySelector('.a'),b=$('sus').querySelector('.b');
-     S(a,{opacity:eo(pr(t,19.45,19.7)),transform:`translateY(${(1-eo(pr(t,19.45,19.7)))*40}px)`});
-     const bk=back(pr(t,19.55,19.85)); S(b,{opacity:cl(bk),transform:`scale(${.75+.25*cl(bk,0,1.1)})`});
-     S($('sus'),{opacity:1-ein(pr(t,20.15,20.35))});}
-   const on=t>=19.4&&t<22.0; S($('envW'),{display:on?'block':'none'});
+     S(a,{opacity:eo(pr(t,22.1,22.35)),transform:`translateY(${(1-eo(pr(t,22.1,22.35)))*40}px)`});
+     const bk=back(pr(t,22.2,22.5)); S(b,{opacity:cl(bk),transform:`scale(${.75+.25*cl(bk,0,1.1)})`});
+     S($('sus'),{opacity:1-ein(pr(t,23.15,23.35))});}
+   const on=t>=22.05&&t<26.0; S($('envW'),{display:on?'block':'none'});
    if(on){
-     const ek=eo(pr(t,19.4,19.9)), drop=eio(pr(t,20.8,21.3)), out=eio(pr(t,21.7,21.95));
+     const ek=eo(pr(t,22.05,22.55)), drop=eio(pr(t,24.13,24.63)), out=eio(pr(t,25.7,25.95));
      S($('envW'),{transform:`translateY(${(1-ek)*700}px) rotate(${(1-ek)*-8}deg)`,opacity:1});
      ['eBack','ePocket','eFlap','seal'].forEach(id=>S($(id),{transform:(id==='eFlap'?'':'')+`translateY(${drop*620}px)`,opacity:1-drop}));
      // seal: pulse on the beat, cracks at 20.0
-     const pulse=1+.06*Math.exp(-Math.max(0,t-19.3333)*6)*(t>=19.3333?1:0)+.05*(t>=19.6667&&t<20?Math.exp(-(t-19.6667)*8):0);
-     const cr=pr(t,20.0,20.45);
+     const pulse=1+.06*(t>=22.6667?Math.exp(-(t-22.6667)*6):0)+.05*(t>=23.0&&t<23.3333?Math.exp(-(t-23.0)*8):0);
+     const cr=pr(t,23.3333,23.78);
      const h1=$('seal').querySelector('.h1'), h2=$('seal').querySelector('.h2');
-     S(h1,{transform:`translate(${-cr*160}px,${cr*cr*420}px) rotate(${-cr*70}deg) scale(${pulse})`,opacity:1-pr(t,20.25,20.45)});
-     S(h2,{transform:`translate(${cr*160}px,${cr*cr*420}px) rotate(${cr*70}deg) scale(${pulse})`,opacity:1-pr(t,20.25,20.45)});
+     S(h1,{transform:`translate(${-cr*160}px,${cr*cr*420}px) rotate(${-cr*70}deg) scale(${pulse})`,opacity:1-pr(t,23.58,23.78)});
+     S(h2,{transform:`translate(${cr*160}px,${cr*cr*420}px) rotate(${cr*70}deg) scale(${pulse})`,opacity:1-pr(t,23.58,23.78)});
      // flap opens 20.05-20.35
-     const fk=eio(pr(t,20.05,20.35)), ang=-180*fk;
+     const fk=eio(pr(t,23.38,23.68)), ang=-180*fk;
      S($('eFlap'),{transform:`translateY(${drop*620}px) perspective(1400px) rotateX(${ang}deg)`,zIndex:fk>.5?2:5,filter:`brightness(${1-.35*Math.sin(Math.PI*fk)})`});
      // card rises 20.3-20.667, then settles and scales while the envelope falls away
-     const rk=eio(pr(t,20.3,20.6667)), sk=eo(pr(t,20.75,21.25));
-     const pop=t>=20.6667?1+.05*Math.exp(-(t-20.6667)*8):1;
-     S($('eCard'),{zIndex:t>=20.6667?7:3,transform:`translateY(${-400*rk+170*sk}px) scale(${(1+.14*sk)*pop*(1-.05*out)})`,opacity:1-out});
-     $('eCard').querySelector('.sh').style.left=lerp(-260,900,pr(t,20.9,21.5))+'px';
+     const rk=eio(pr(t,23.63,24.0)), sk=eo(pr(t,24.08,24.58));
+     const pop=t>=24.0?1+.05*Math.exp(-(t-24.0)*8):1;
+     S($('eCard'),{zIndex:t>=24.0?7:3,transform:`translateY(${-400*rk+170*sk}px) scale(${(1+.14*sk)*pop*(1-.05*out)})`,opacity:1-out});
+     $('eCard').querySelector('.sh').style.left=lerp(-260,900,pr(t,24.25,24.85))+'px';
    }
-   burst(t,20.0,540,1130,['#6E9BF0','#2E5AA6','#163478'],.22);
-   burst(t,20.6667,540,790,['#CFE0FF','#8DB6FF','#FFFFFF'],.55);
-   S($('priceGlow'),{opacity:t>=20.6&&t<22?(.25+.6*eo(pr(t,20.6667,21.0)))*(1-pr(t,21.7,22.0)):0});
-   const ck=back(pr(t,21.05,21.35));
-   S($('pChips'),{display:t>=21.0&&t<22?'flex':'none',opacity:cl(ck)*(1-pr(t,21.7,21.95)),transform:`translateY(${(1-cl(ck,0,1.1))*40}px)`});
+   burst(t,23.3333,540,1130,['#6E9BF0','#2E5AA6','#163478'],.22);
+   burst(t,24.0,540,790,['#CFE0FF','#8DB6FF','#FFFFFF'],.55);
+   S($('priceGlow'),{opacity:t>=23.93&&t<26?(.25+.6*eo(pr(t,24.0,24.33)))*(1-pr(t,25.7,26.0)):0});
+   const ck=back(pr(t,24.4,24.7));
+   S($('pChips'),{display:t>=24.33&&t<26?'flex':'none',opacity:cl(ck)*(1-pr(t,25.7,25.95)),transform:`translateY(${(1-cl(ck,0,1.1))*40}px)`});
   }
 
   /* sahibinden 22.0-23.667, end card 23.667-25 */
-  SHB.render(t,22.0,1.6667);
-  S($('end'),{display:t>=23.6667?'block':'none'});
-  if(t>=23.6667){
-    const e1=eo(pr(t,23.7,24.2)), e2=eo(pr(t,23.9,24.4)), e3=back(pr(t,24.1,24.5));
+  SHB.render(t,26.0,2.0);
+  S($('end'),{display:t>=28.0?'block':'none'});
+  if(t>=28.0){
+    const e1=eo(pr(t,28.05,28.55)), e2=eo(pr(t,28.25,28.75)), e3=back(pr(t,28.45,28.85));
     S($('endLogo'),{opacity:e1,transform:`translateX(-50%) scale(${1.25-.25*e1})`,filter:`blur(${(1-e1)*20}px)`});
     S($('slogan'),{opacity:e2,transform:`translateY(${(1-e2)*60}px)`});
     S($('cta'),{opacity:cl(e3),transform:`translateY(${(1-cl(e3,0,1.2))*40}px)`});
   }
-  $('stage').style.filter=`brightness(${1-pr(t,24.65,25.0)})`;
+  $('stage').style.filter=`brightness(${1-pr(t,29.1,29.5)})`;
 };
 window.render(0,0);
 </script>

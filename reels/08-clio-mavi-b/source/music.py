@@ -2,10 +2,11 @@
 # 90 BPM, G minor (Gm - Eb - Bb - F), cinematic neo-classical trap: felt piano ostinato, string pads, 808, trap hats.
 # Bars are anchored at 2.0 s (beat 0.667, bar 2.667) to match reel.html:
 #   0-2.0     three shutter panels: piano notes + air, string swell, reverse into the title hit
-#   2.0       title: orchestral boom, 808 groove starts | 4.667 spec sheet (soft ticks per row)
-#   7.333 ... four chapters: shutter swish on the blinds, a glassy ping per hotspot
-#   18.0      bonus: whoosh, 18.333 stamp thud | 19.333 suspense: tremolo strings, ticking
-#   20.0      wax seal cracks, flap, card slides out, 20.667 hit + chord | 22.0 sahibinden | 23.667 end chord, fade
+#   2.0       title: orchestral boom, 808 groove starts
+#   4.667 ... four chapters: shutter swish on the blinds, a glassy ping per hotspot
+#   15.333    spec sheet (tick per row) | 19.333 bonus: whoosh, 19.667 stamp thud
+#   22.0      suspense: tremolo strings, ticking | 23.333 wax seal cracks, flap, card slides out, 24.0 hit + chord
+#   26.0      sahibinden | 28.0 end chord, fade
 # usage: python3 music.py out.wav
 import sys
 import numpy as np
@@ -16,7 +17,7 @@ SR = 44100
 BPM = 90
 B = 60 / BPM
 BAR = 4 * B
-DUR = 25.0
+DUR = 29.5
 N = int(SR * DUR)
 rng = np.random.default_rng(808)
 def buf(): return np.zeros(N)
@@ -127,28 +128,27 @@ def ostinato(a, b, g):
         ch = CH[bar_of(t)]; m = ch[OST[k % 8]] + 12
         add(pno, piano(m, 1.0, .9 if k % 2 == 0 else .65), t, g)
         k += 1; t += B / 2
-ostinato(2.0, 18.0, .22); ostinato(20.6667, 22.0, .22); ostinato(22.0, 23.6667, .14)
-for i in range(4): add(pno, piano(74 + (i % 2) * 2, .6, .7), 19.3333 + i * .3333, .2)   # suspense repeats
-add(pno, piano(74, .6, .8), 20.6667 - .02, 0)
+ostinato(2.0, 22.0, .22); ostinato(24.0, 26.0, .22); ostinato(26.0, 28.0, .14)
+for i in range(4): add(pno, piano(74 + (i % 2) * 2, .6, .7), 22.6667 + i * .3333, .2)   # suspense repeats
 pno = reverb(pno, 2.2, .35)
 # melody (bars 2-5)
 mel = buf()
 MEL = [(0, 79, 1.5), (1.5, 77, .5), (2, 74, 2), (4, 75, 1), (5, 74, .5), (5.5, 72, .5), (6, 70, 2),
        (8, 74, 1.5), (9.5, 72, .5), (10, 70, 1), (11, 69, 1), (12, 67, 4)]
-for k, m, d in MEL: add(mel, piano(m, d * B + .8, 1.0), bt(8 + k), .3)   # from 7.333
+for k, m, d in MEL: add(mel, piano(m, d * B + .8, 1.0), bt(4 + k), .3)   # chapters, from 4.667
 mel = reverb(mel, 2.6, .45)
 
 # ---------- strings ----------
 st_ = buf()
 add(st_, strings(CH[0], 2.4, 0) * np.linspace(0, 1, int(SR * 2.4)), -0.3, .05)
-for b in range(6):
+for b in range(8):
     t0 = A0 + b * BAR
-    if t0 < 18.0: add(st_, strings(CH[b % 4], BAR + .7), t0, .045)
-n = int(SR * 1.4); tt = np.arange(n) / SR
-trem = strings([62, 67, 70], 1.4, 0) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 12 * tt))) * np.linspace(.2, 1, n)
-add(st_, trem, 19.3333, .06)
-add(st_, strings(CH[0], 2.0), 20.6667, .06)
-add(st_, strings([43, 55, 62, 67, 70, 74], 1.6), 23.6667, .05)
+    if t0 < 22.0: add(st_, strings(CH[b % 4], BAR + .7), t0, .045)
+n = int(SR * 2.0); tt = np.arange(n) / SR
+trem = strings([62, 67, 70], 2.0, 0) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 12 * tt))) * np.linspace(.2, 1, n)
+add(st_, trem, 22.0, .06)
+add(st_, strings(CH[0], 2.0), 24.0, .06)
+add(st_, strings([43, 55, 62, 67, 70, 74], 1.6), 28.0, .05)
 st_ = reverb(st_, 3.0, .5)
 
 # ---------- drums: 808 trap ----------
@@ -183,14 +183,14 @@ def groove(a, b, light=False):
             else: add(drums, HH, tt, .14 if k % 2 == 0 else .09)
             k += 1
         t += BAR; bi += 1
-groove(2.0, 18.0); groove(20.6667, 22.0); groove(22.0, 23.6667, light=True)
-add(bass, k808(31, 1.6), 18.3333, .6)
-add(bass, k808(31, 1.8), 23.6667, .65)
+groove(2.0, 22.0); groove(24.0, 26.0); groove(26.0, 28.0, light=True)
+add(bass, k808(31, 1.6), 19.6667, .6)
+add(bass, k808(31, 1.8), 28.0, .65)
 side = np.ones(N)
 for t in kicks:
     i = int(t * SR); n = min(int(0.3 * SR), N - i)
     if n > 0: side[i:i + n] = np.minimum(side[i:i + n], 1 - 0.45 * np.exp(-np.arange(n) / SR * 9))
-for i in range(8): add(drums, HH, 19.3333 + i * B / 2, .08 + .01 * i)     # ticking under the envelope
+for i in range(8): add(drums, HH, 22.6667 + i * B / 2, .08 + .01 * i)     # ticking under the envelope
 
 # ---------- fx ----------
 def ping(m):
@@ -223,37 +223,38 @@ for i in range(3): add(fx, whoosh(.4, 400, 6000), i * .3333 - .1, .18)
 n = int(SR * .8); rv = reverb(np.concatenate([hp(rng.standard_normal(n), 3000) * np.exp(-np.arange(n) / SR * 6), np.zeros(n)]), 1.2, .9)[::-1][:n]
 add(fx, rv * np.linspace(0, 1, n) ** 2, 1.2, .45)
 add(fx, hit(1.0, 2.4), 2.0, .95)
-add(fx, whoosh(.5, 600, 7000), 4.42, .3)
-for i in range(5): add(fx, blip(1600 + 200 * i, .025), 5.0 + i * .3333, .07); add(fx, ping(84 + [0, 3, 5, 7, 10][i]) * .3, 5.15 + i * .3333, .05)
+add(fx, whoosh(.5, 600, 7000), 15.08, .3)
+for i in range(6): add(fx, blip(1600 + 200 * i, .025), 15.6667 + i * .5, .07); add(fx, ping(84 + [0, 3, 5, 7, 10, 12][i]) * .3, 15.8 + i * .5, .05)
 for c in range(4):
-    c0 = 7.3333 + c * 4 * B
+    c0 = 4.6667 + c * 4 * B
     add(fx, shutter(), c0 - .05, .35)
     add(fx, ping(86), c0 + .45, .07); add(fx, ping(91), c0 + 1.0, .07)
-add(fx, whoosh(.5, 600, 7000), 17.75, .3)
-add(fx, thud(), 18.3333, .8); add(fx, hit(.6, 1.4), 18.3333, .4)
-for i, m in enumerate((79, 82, 86)): add(fx, ping(m), 18.5 + i * .08, .05)
-add(fx, paper(.5, True), 19.35, .25)
-add(fx, crack(), 20.0, .7)
-add(fx, paper(.3, False), 20.05, .3)
-add(fx, paper(.37, True), 20.3, .35)
-add(fx, hit(1.0, 2.4), 20.6667, .95); stab(20.6667, [67, 70, 74, 79], 1.8, .22)
-for i, m in enumerate((86, 89, 91, 94)): add(fx, chime(m), 20.85 + i * .08, .05)
-add(fx, whoosh(.5), 21.75, .28); add(fx, hit(.45, 1.0), 22.0, .3)
-for t, m in ((22.2, 86), (22.6, 89), (23.1, 94)): add(fx, chime(m, .9), t, .05)
-for i in range(8): add(fx, blip(3000, .02), 22.6 + i * .05, .05)
-add(fx, whoosh(.5), 23.42, .28); add(fx, hit(.55, 1.5), 23.6667, .45)
+add(fx, whoosh(.5, 600, 7000), 19.08, .3)
+add(fx, thud(), 19.6667, .8); add(fx, hit(.6, 1.4), 19.6667, .4)
+for i, m in enumerate((79, 82, 86)): add(fx, ping(m), 19.83 + i * .08, .05)
+add(fx, whoosh(.5, 600, 7000), 21.75, .3)
+add(fx, paper(.5, True), 22.05, .25)
+add(fx, crack(), 23.3333, .7)
+add(fx, paper(.3, False), 23.38, .3)
+add(fx, paper(.37, True), 23.63, .35)
+add(fx, hit(1.0, 2.4), 24.0, .95); stab(24.0, [67, 70, 74, 79], 1.8, .22)
+for i, m in enumerate((86, 89, 91, 94)): add(fx, chime(m), 24.18 + i * .08, .05)
+add(fx, whoosh(.5), 25.75, .28); add(fx, hit(.45, 1.0), 26.0, .3)
+for t, m in ((26.25, 86), (26.75, 89), (27.4, 94)): add(fx, chime(m, .9), t, .05)
+for i in range(8): add(fx, blip(3000, .02), 26.75 + i * .05, .05)
+add(fx, whoosh(.5), 27.75, .28); add(fx, hit(.55, 1.5), 28.0, .45)
 fx = reverb(fx, 1.5, .18)
 
 out = buf()
-for i, m in enumerate((55, 62, 67, 70, 74)): add(out, piano(m, 2.2, .8), 23.6667 + i * .06, .22)
+for i, m in enumerate((55, 62, 67, 70, 74)): add(out, piano(m, 2.2, .8), 28.0 + i * .06, .22)
 out = reverb(out, 2.8, .5)
 
 mix = (pno + mel + st_ + drums * 1.0) * side + bass + fx + out
 gap = np.ones(N)
 i0, i1 = int(1.92 * SR), int(2.0 * SR); gap[i0:i1] = np.linspace(1, .4, i1 - i0)
-i0, i1 = int(20.6 * SR), int(20.6667 * SR); gap[i0:i1] = np.linspace(1, .3, i1 - i0)
+i0, i1 = int(23.93 * SR), int(24.0 * SR); gap[i0:i1] = np.linspace(1, .3, i1 - i0)
 mix *= gap
-f0 = int(24.3 * SR); fade = np.ones(N); fade[f0:] = np.linspace(1, 0, N - f0) ** 1.5
+f0 = int(28.8 * SR); fade = np.ones(N); fade[f0:] = np.linspace(1, 0, N - f0) ** 1.5
 mix *= fade
 mix = hp(mix, 25)
 mix = np.tanh(mix * 1.3) / np.tanh(1.3)
