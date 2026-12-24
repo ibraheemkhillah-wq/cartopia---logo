@@ -321,3 +321,31 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #şasihasarı #ekspertiz #ikincielaraba #istanbul
 ```
+
+## Vitrinde · SEAT Arona 1.0 EcoTSI Xperience 2024 (Ocak, kaydırmalı 7 sayfa, açık sütun)
+```
+Vitrinde bu hafta: SEAT Arona 1.0 EcoTSI Xperience | 2024 ✨
+
+Hatasız, boyasız, değişensiz… Tertemiz bir Arona sizi bekliyor 💙
+
+🔹 2024 model · 51.000 km
+🔹 1.0 EcoTSI benzin · 116 HP · Otomatik
+🔹 Dijital kokpit & multimedya ekranı
+🔹 Geri görüş kamerası & 360° park sensörü
+🔹 Otomatik park · Çarpışma önleyici · Tabela okuyucu
+🔹 Anahtarsız giriş & çalıştırma · Elektrikli katlanır aynalar
+🔹 Şase, airbag ve önemli yerlerinde hatasız
+🔹 TRAMER kaydı: 15.973 TL (şeffaf bilgi)
+
+💰 Fiyat: 1.550.000 TL
+💳 Uygun kredi imkânı
+
+Detaylar ve test sürüşü için DM veya WhatsApp 👇
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #seatarona #ikincielaraba #satılıkaraba #başakşehir
+```
