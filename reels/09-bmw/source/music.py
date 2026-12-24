@@ -100,10 +100,10 @@ A0 = 2.0
 def bt(k): return A0 + k * B           # beat k after the anchor
 def bar_of(t): return int(np.floor((t - A0 + 1e-6) / BAR)) % 4
 CH = [[55, 58, 62], [51, 55, 58], [50, 53, 58], [53, 57, 60]]     # Gm Eb Bb F
-TI, TLG = 10 * B, 6 * B
-C0, CL = 16 * B, 8 * B
-TSP, TBO, TPR, TSH, TEN = 48 * B, 56 * B, 62 * B, 74 * B, 80 * B
-CUTS = [0, 2 * B, 3 * B, 4 * B, 5 * B, 5.5 * B]
+TI, TLG = 16 * B, 10 * B
+C0, CL = 21 * B, 7 * B
+TSP, TBO, TPR, TSH, TEN = 49 * B, 56 * B, 62 * B, 74 * B, 80 * B
+CUTS = [k * B for k in (0, 1.5, 3, 4, 5, 6, 7, 7.5, 8, 8.5, 9, 9.5)]
 def bar_of(t): return int(np.floor((t - TI + 1e-6) / BAR)) % 4
 CH = [[62, 65, 69], [58, 62, 65], [60, 65, 69], [60, 64, 67]]     # Dm Bb F C
 RT = [38, 34, 41, 36]
@@ -189,7 +189,7 @@ raw = sum(supersaw(hz(m), n, .012) for m in (38, 50, 57, 62)); rp = (tt / TI) **
 dr = (lp(raw, 300) * (1 - rp) + lp(raw, 2800) * rp) * (tt / TI) ** .6
 add(pads, dr, 0, .22)
 for c in CUTS: add(fx, thump(), c, .7); add(fx, tick(4000), c, .4); add(fx, whoosh(.18, 1500, 9000), c - .1, .12)
-for k in range(12): add(drums, hat(), k * B / 2, .05 + .03 * (k % 2))
+for k in range(int(round(TLG / (B / 2)))): add(drums, hat(), k * B / 2, .05 + .03 * (k % 2))
 add(fx, riser(TI - TLG), TLG, .3)
 for i, m in enumerate((86, 81, 93)): add(fx, chime(m, 1.6), TLG + .6 + i * .07, .09)
 nn = int(.9 * SR); rv = reverb(np.concatenate([hp(rng.standard_normal(nn), 3000) * np.exp(-np.arange(nn) / SR * 6), np.zeros(nn)]), 1.2, .9)[::-1][:nn]

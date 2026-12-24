@@ -194,8 +194,8 @@ function hash(n){const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)}
    3.488 title | 5.581 + 2.791*i four chapters | 16.744 numbers | 19.535 bonus (stamp 19.884)
    21.628 price on an iDrive-style dial: 7 digits dialled in, press 24.767 | 25.814 sahibinden | 27.907 end card, fade 29.6-30 */
 const BT=60/172, BAR=BT*4;
-const TI=10*BT, C0=16*BT, CL=8*BT, TSP=48*BT, TBO=56*BT, TPR=62*BT, TSH=74*BT, TEN=80*BT;
-const BADGES=[[0,'headlight'],[2*BT,'wheel'],[3*BT,'cabin'],[4*BT,'rear'],[5*BT,'rear34r'],[5.5*BT,'cockpit']], TLG=6*BT;
+const TI=16*BT, C0=21*BT, CL=7*BT, TSP=49*BT, TBO=56*BT, TPR=62*BT, TSH=74*BT, TEN=80*BT;
+const BADGES=[[0,'headlight'],[1.5,'wheel'],[3,'rear'],[4,'cabin'],[5,'rear34l'],[6,'cockpit'],[7,'headlight'],[7.5,'rear34r'],[8,'wheel'],[8.5,'cabin'],[9,'rear'],[9.5,'cockpit']].map(([b,n])=>[b*BT,n]), TLG=10*BT;
 const SH=[
  {t:TI,      img:'hero34',   fx:.5, z:1.24,yc:900, cut:'zoom'},
  {t:C0,      img:'gear',     fx:.47,z:1.3, yc:900, cut:'blinds'},
