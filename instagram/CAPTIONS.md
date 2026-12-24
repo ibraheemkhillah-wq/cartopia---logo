@@ -296,3 +296,28 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #satıldı #daciaduster #ikincielaraba #istanbul
 ```
+
+## Şeffaf Rapor · Şasi hasarı nasıl anlaşılır? (الأفتح · 5 Ocak)
+```
+Şasi hasarı nasıl anlaşılır? 🔍🚗
+
+Şasi, aracın iskeletidir. Hasarı hem güvenliği hem de değeri doğrudan etkiler. İşte dikkat etmeniz gereken 5 işaret:
+
+1️⃣ Kapı, kaput ve bagaj aralıkları eşit değil
+2️⃣ Bağlantı noktalarında kaynak ve bozulmuş mastik izi
+3️⃣ Çamurluk ve kapı cıvatalarında söküm izi
+4️⃣ Araç bir yana çekiyor, lastikler düzensiz aşınıyor
+5️⃣ Ekspertizde şasi notu, TRAMER'de ağır hasar kaydı
+
+Ekspertiz raporunda "Şasi & Gövde" bölümüne mutlaka bakın. Biz araç almadan önce raporu sizinle birlikte okuyoruz. 🤝
+
+Kaydet, araç alırken işine yarayacak! 📌
+
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #şasihasarı #ekspertiz #ikincielaraba #istanbul
+```
