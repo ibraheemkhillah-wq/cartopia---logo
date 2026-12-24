@@ -9,9 +9,9 @@ S=[]
 
 # 1 — cover: arch window + rotating seal
 seal_txt='HATASIZ • BOYASIZ • DEĞİŞENSİZ • '
-S.append(("A1",bg('f34.jpg',.34,16)+f'''
+S.append(("A1",bg('front.jpg',.34,16)+f'''
 {eb('KAYDIR →')}
-<div class="arch"><img src="f34.jpg" style="object-position:78% 60%"></div>
+<div class="arch"><img src="front.jpg" style="object-position:50% 62%;transform:scale(1.14);transform-origin:50% 62%"></div>
 <div class="seal"><svg viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
 <text font-family="Poppins" font-weight="800" font-size="17.2" letter-spacing="1.2" fill="{NAVY}"><textPath href="#cp">{seal_txt}</textPath></text></svg>
 <div class="sealc"><b>2024</b><span>MODEL</span></div></div>
