@@ -1,0 +1,485 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:500;font-style:normal;src:url(fonts/poppins-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:500;font-style:normal;src:url(fonts/poppins-latin-ext-500-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:500;font-style:italic;src:url(fonts/poppins-latin-500-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:500;font-style:italic;src:url(fonts/poppins-latin-ext-500-italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:600;font-style:normal;src:url(fonts/poppins-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:600;font-style:normal;src:url(fonts/poppins-latin-ext-600-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:600;font-style:italic;src:url(fonts/poppins-latin-600-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:600;font-style:italic;src:url(fonts/poppins-latin-ext-600-italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:700;font-style:normal;src:url(fonts/poppins-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:700;font-style:normal;src:url(fonts/poppins-latin-ext-700-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:700;font-style:italic;src:url(fonts/poppins-latin-700-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:700;font-style:italic;src:url(fonts/poppins-latin-ext-700-italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:800;font-style:normal;src:url(fonts/poppins-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:800;font-style:normal;src:url(fonts/poppins-latin-ext-800-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:800;font-style:italic;src:url(fonts/poppins-latin-800-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:800;font-style:italic;src:url(fonts/poppins-latin-ext-800-italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:900;font-style:normal;src:url(fonts/poppins-latin-900-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:900;font-style:normal;src:url(fonts/poppins-latin-ext-900-normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:P;font-weight:900;font-style:italic;src:url(fonts/poppins-latin-900-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:P;font-weight:900;font-style:italic;src:url(fonts/poppins-latin-ext-900-italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:P,sans-serif;color:#fff;background:#02050E}
+.abs{position:absolute}
+.shot{position:absolute;inset:0;overflow:hidden;display:none}
+.shot .bb{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:brightness(.55) saturate(.95)}
+.shot .im{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 7%,#000 90%,transparent 100%)}
+.shot .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,5,14,.6) 0%,rgba(2,5,14,0) 20%,rgba(2,5,14,0) 55%,rgba(2,5,14,.85) 85%,rgba(2,5,14,.95) 100%)}
+#wash{inset:0;background:linear-gradient(180deg,#0B1E4E 0%,#071334 60%,#030A1E 100%);mix-blend-mode:soft-light;opacity:.4;pointer-events:none}
+#vignette{inset:0;background:radial-gradient(115% 85% at 50% 45%,transparent 60%,rgba(1,4,12,.7) 100%);pointer-events:none}
+#grain{inset:-50px;opacity:.04;mix-blend-mode:overlay;pointer-events:none}
+#flash{inset:0;background:#EAF1FF;opacity:0;pointer-events:none}
+#lines,#parts{inset:0;pointer-events:none}
+#dim{inset:0;background:#02050E;opacity:0}
+/* frame */
+#top{left:72px;right:72px;top:96px;display:flex;justify-content:space-between;align-items:center;font-weight:700;letter-spacing:.32em;font-size:26px;color:#BFD3FB;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+#top .l{display:flex;align-items:center;gap:16px;height:40px;overflow:hidden}
+#top svg{width:30px;height:30px;color:#6EA0FF;flex:none}
+#secWrap{position:relative;height:40px;overflow:hidden;width:520px}
+#secWrap span{position:absolute;left:0;top:0;line-height:40px;white-space:nowrap}
+#foot{left:0;right:0;bottom:120px;height:120px}
+#foot .line{position:absolute;left:72px;right:72px;top:0;height:2px;background:rgba(255,255,255,.85)}
+#foot .star{position:absolute;left:50%;top:-17px;width:36px;height:36px;margin-left:-18px}
+#foot .star svg{width:36px;height:36px;color:#fff;filter:drop-shadow(0 0 6px #03081A) drop-shadow(0 0 3px #03081A)}
+#foot img{position:absolute;left:50%;top:40px;height:58px;transform:translateX(-50%)}
+/* intro / title */
+#vword{left:0;top:0;transform-origin:0 0;font-weight:900;font-style:italic;font-size:430px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(207,224,255,.85);white-space:nowrap;letter-spacing:.02em}
+#kick{left:72px;right:72px;top:210px;text-align:right;font-weight:700;font-size:26px;letter-spacing:.5em;color:#9FB6E4}
+#ttl{right:72px;top:1210px;text-align:right}
+#ttl .a{font-weight:700;font-size:38px;letter-spacing:.62em;color:#9FB6E4;margin-right:-.62em}
+#ttl .b{margin-top:34px;font-weight:900;font-style:italic;font-size:250px;line-height:.92;background:linear-gradient(100deg,#FFFFFF 0%,#CFE0FF 45%,#6EA0FF 100%);-webkit-background-clip:text;color:transparent;padding:0 20px 0 60px;margin-right:-20px}
+#ttl .r{height:3px;width:420px;margin:18px 0 18px auto;background:linear-gradient(90deg,transparent,#8DB6FF);transform-origin:100% 50%}
+#ttl .c{font-weight:600;font-size:36px;letter-spacing:.06em;color:#DCE7FB}
+/* spec sheet */
+#spec{left:72px;right:72px;top:1110px}
+#spec .row{display:flex;align-items:baseline;height:86px}
+#spec .k{font-weight:700;font-size:27px;letter-spacing:.26em;color:#9FB6E4;white-space:nowrap}
+#spec .d{flex:1;margin:0 20px;border-bottom:3px dotted rgba(150,190,255,.45);transform-origin:0 50%}
+#spec .v{font-weight:800;font-style:italic;font-size:54px;white-space:nowrap}
+#spec .v small{font-size:32px;color:#BFD3FB;margin-left:6px}
+/* chapters */
+#chap{left:72px;top:190px}
+#chap .n{font-weight:900;font-style:italic;font-size:210px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(207,224,255,.9)}
+#chap .t{font-weight:800;font-style:italic;font-size:60px;margin-top:-8px;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#chap .bar{height:3px;width:160px;background:#6EA0FF;margin-top:14px;transform-origin:0 50%}
+.dot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(110,160,255,.55),0 0 30px rgba(110,160,255,.9)}
+.ring{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:3px solid rgba(207,224,255,.9)}
+.lab{position:absolute;padding:18px 30px 20px;border-radius:24px;background:rgba(6,16,42,.62);border:2px solid rgba(150,190,255,.5);backdrop-filter:blur(14px);box-shadow:0 20px 60px rgba(0,0,0,.45);white-space:nowrap}
+.lab b{display:block;font-weight:800;font-style:italic;font-size:46px;line-height:1.15}
+.lab i{display:block;font-style:normal;font-weight:600;font-size:26px;letter-spacing:.08em;color:#BFD3FB;margin-top:2px}
+/* bonus stamp */
+#stamp{left:270px;top:720px;width:540px;height:540px}
+#bchip{left:0;right:0;top:600px;text-align:center}
+#bsub{left:0;right:0;top:1300px;text-align:center;font-weight:700;font-style:italic;font-size:44px;color:#DCE7FB;text-shadow:0 6px 30px rgba(0,0,0,.7)}
+#bchip span{display:inline-block;font-weight:800;font-size:30px;letter-spacing:.3em;padding:12px 30px 12px 40px;border-radius:999px;background:#fff;color:#0E1E44}
+/* envelope reveal */
+#sus{left:0;right:0;top:330px;text-align:center}
+#sus .a{font-weight:700;font-size:60px;color:#DCE7FB}
+#sus .b{font-weight:900;font-style:italic;font-size:150px;line-height:1;background:linear-gradient(100deg,#FFFFFF,#8DB6FF);-webkit-background-clip:text;color:transparent;padding:0 40px}
+#priceGlow{left:20px;right:20px;top:500px;height:700px;border-radius:50%;background:radial-gradient(closest-side,rgba(110,160,255,.55),transparent);filter:blur(30px);opacity:0}
+#pChips{left:60px;right:60px;top:1240px;display:flex;justify-content:center;gap:18px}
+.chip{font-weight:600;font-size:34px;padding:14px 30px;border-radius:999px;background:rgba(120,165,255,.14);border:2px solid rgba(150,190,255,.38);backdrop-filter:blur(10px);white-space:nowrap}
+/* end */
+#end{inset:0;display:none}
+#endLogo{position:absolute;left:50%;top:740px;width:760px;transform:translateX(-50%)}
+#slogan{position:absolute;left:0;right:0;top:990px;text-align:center;font-weight:900;font-style:italic;font-size:84px;line-height:1.08}
+#slogan b{display:block}
+#slogan .x{background:linear-gradient(100deg,#9CC0FF,#4F86E6);-webkit-background-clip:text;color:transparent}
+#cta{position:absolute;left:0;right:0;top:1280px;display:flex;justify-content:center;gap:20px 18px;flex-wrap:wrap;padding:0 60px}
+.chip.y{background:#FFE800;border-color:#E6D100;color:#1C1C1C;font-weight:700;box-shadow:0 0 40px rgba(255,232,0,.25)}
+/* logo intro */
+#intro{inset:0;pointer-events:none}
+.bs{position:absolute;inset:0;overflow:hidden;display:none;background:#000}
+.bs img{position:absolute;left:0;top:0;transform-origin:0 0;width:1188px;height:2112px}
+#lgW{inset:0;display:none;background:radial-gradient(70% 45% at 50% 46%,#0B1838 0%,#03070F 60%,#000 100%)}
+#lgB{position:absolute;inset:0;clip-path:circle(170px at 540px 880px)}
+#lgB img{position:absolute;left:0;top:0;transform-origin:0 0;width:1188px;height:2112px}
+#lgR{position:absolute;left:0;top:0}
+#lgT{position:absolute;left:0;right:0;top:1150px;text-align:center}
+#lgT .a{font-weight:900;font-style:italic;font-size:92px;line-height:1;background:linear-gradient(100deg,#FFFFFF,#CFE0FF 50%,#6EA0FF);-webkit-background-clip:text;color:transparent;padding:0 30px}
+#lgT .b{margin-top:22px;font-weight:700;font-size:30px;letter-spacing:.6em;color:#9FB6E4;padding-left:.6em}
+#lgK{position:absolute;left:0;right:0;top:560px;text-align:center;font-weight:700;font-size:26px;letter-spacing:.55em;color:#9FB6E4;padding-left:.55em}
+/* iDrive dial price */
+#scr{left:70px;right:70px;top:400px;height:330px;border-radius:30px;background:linear-gradient(165deg,rgba(16,32,72,.92),rgba(4,9,24,.94));border:2px solid rgba(150,190,255,.45);box-shadow:0 40px 120px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);overflow:hidden}
+#scr .hd{position:absolute;left:40px;right:40px;top:26px;display:flex;justify-content:space-between;font-weight:700;font-size:24px;letter-spacing:.4em;color:#8DB6FF}
+#scr .hd span:last-child{color:#5E7BB4}
+#scr .ln{position:absolute;left:40px;right:40px;top:70px;height:2px;background:linear-gradient(90deg,#6EA0FF,rgba(110,160,255,.1))}
+#scr .pr{position:absolute;left:0;right:0;top:96px;text-align:center;white-space:nowrap}
+#scr .pr span{display:inline-block;font-weight:900;font-style:italic;font-size:150px;line-height:1.1;font-variant-numeric:tabular-nums}
+#scr .pr span.dt{color:rgba(207,224,255,.5)}
+#scr .pr span.tl{font-size:70px;margin-left:18px;background:linear-gradient(100deg,#CFE0FF,#6EA0FF);-webkit-background-clip:text;color:transparent;padding-right:10px}
+#scr .sw{position:absolute;top:0;bottom:0;width:220px;background:linear-gradient(90deg,transparent,rgba(180,210,255,.35),transparent);transform:skewX(-18deg)}
+#dial{left:90px;top:770px}
+#pChips{top:290px}
+</style></head>
+<body><div id="stage">
+  <div id="shots" class="abs" style="inset:0;z-index:0"></div>
+  <div id="wash" class="abs"></div>
+  <div id="dim" class="abs"></div>
+  <canvas id="lines" class="abs" width="1080" height="1920"></canvas>
+
+  <div id="vword" class="abs">BMW</div>
+  <div id="kick" class="abs">CARTOPIA · DOSYA Nº 09</div>
+  <div id="ttl" class="abs"><div class="a">BMW</div><div class="b">218i</div><div class="r"></div><div class="c">2023 · Gran Coupé · Sport Line</div></div>
+
+  <div id="spec" class="abs">
+    <div class="row"><span class="k">MODEL YILI</span><span class="d"></span><span class="v">2023</span></div>
+    <div class="row"><span class="k">KİLOMETRE</span><span class="d"></span><span class="v">103.000<small>km</small></span></div>
+    <div class="row"><span class="k">MOTOR</span><span class="d"></span><span class="v">1.5 · 136<small>HP</small></span></div>
+    <div class="row"><span class="k">ŞANZIMAN</span><span class="d"></span><span class="v">Otomatik</span></div>
+    <div class="row"><span class="k">YAKIT</span><span class="d"></span><span class="v">Benzin</span></div>
+    <div class="row"><span class="k">RENK</span><span class="d"></span><span class="v">Gümüş Gri</span></div>
+  </div>
+
+  <div id="chap" class="abs"><div class="n">01</div><div class="t">Şanzıman</div><div class="bar"></div></div>
+  <svg id="ann" class="abs" width="1080" height="1920" style="left:0;top:0;pointer-events:none"><path id="ln0" fill="none" stroke="#CFE0FF" stroke-width="3"/><path id="ln1" fill="none" stroke="#CFE0FF" stroke-width="3"/></svg>
+  <div id="hs0"><div class="ring"></div><div class="dot"></div></div><div id="hs1"><div class="ring"></div><div class="dot"></div></div>
+  <div id="lab0" class="lab"><b></b><i></i></div><div id="lab1" class="lab"><b></b><i></i></div>
+
+  <div id="bchip" class="abs"><span>BONUS</span></div>
+  <canvas id="stamp" class="abs" width="540" height="540"></canvas>
+  <div id="bsub" class="abs">Şase &amp; airbag hatasız</div>
+
+  <div id="sus" class="abs"><div class="a">Fiyatı mı?</div><div class="b">Kadranda.</div></div>
+  <div id="priceGlow" class="abs"></div>
+  <div id="scr" class="abs"><div class="hd"><span>FİYAT</span><span>BMW 218i</span></div><div class="ln"></div><div class="pr"></div><div class="sw"></div></div>
+  <canvas id="dial" class="abs" width="900" height="900"></canvas>
+  <div id="pChips" class="abs"><span class="chip">Uygun kredi imkânı</span></div>
+
+  <canvas id="parts" class="abs" width="1080" height="1920"></canvas>
+
+  <div id="intro" class="abs">
+    <div id="bsW"></div>
+    <div id="lgW" class="abs"><div id="lgK">CARTOPIA SUNAR</div><div id="lgB"><img src="photos/badge/steering.jpg" alt=""></div>
+      <svg id="lgR" width="1080" height="1920"><circle id="r1" cx="540" cy="880" r="214" fill="none" stroke="#CFE0FF" stroke-width="4"/><circle id="r2" cx="540" cy="880" r="188" fill="none" stroke="#CFE0FF" stroke-width="2"/></svg>
+      <div id="lgT"><div class="a">218i</div><div class="b">GRAN COUPÉ</div></div></div>
+  </div>
+
+  <div id="end" class="abs"><div class="abs" style="inset:0;background:radial-gradient(120% 70% at 50% 42%,#12285A 0%,#0A1734 45%,#03081A 100%)"></div>
+    <img id="endLogo" src="logo_white.png" alt="">
+    <div id="slogan"><b>Hızlı Satış,</b><b class="x">Garantili Alış!</b></div>
+    <div id="cta"><span class="chip">Başakşehir · İstanbul</span><span class="chip">DM · WhatsApp</span><span class="chip y">sahibinden: Cartopia</span></div>
+  </div>
+
+  <div id="top" class="abs"><div class="l"><svg viewBox="0 0 24 24"><path d="M12 0C12.9 6.6 17.4 11.1 24 12 17.4 12.9 12.9 17.4 12 24 11.1 17.4 6.6 12.9 0 12 6.6 11.1 11.1 6.6 12 0Z" fill="currentColor"/></svg><div id="secWrap"><span id="secA"></span><span id="secB"></span></div></div><span>BMW 218i</span></div>
+  <div id="foot" class="abs"><div class="line"></div><div class="star"><svg viewBox="0 0 24 24"><path d="M12 0C12.9 6.6 17.4 11.1 24 12 17.4 12.9 12.9 17.4 12 24 11.1 17.4 6.6 12.9 0 12 6.6 11.1 11.1 6.6 12 0Z" fill="currentColor"/></svg></div><img src="logo_white.png" alt=""></div>
+
+  <div id="vignette" class="abs"></div>
+  <canvas id="grain" class="abs" width="590" height="1010"></canvas>
+  <div id="flash" class="abs"></div>
+</div>
+<script src="../../_shared/sahibinden.js"></script>
+<script>
+SHB.mount(document.getElementById('end'));
+window.DUR=30.0;
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const pr=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,4);
+const eo2=x=>1-Math.pow(1-x,2);
+const eio=x=>x<.5?8*x*x*x*x:1-Math.pow(-2*x+2,4)/2;
+const ein=x=>x*x*x;
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const S=(el,o)=>{for(const k in o) el.style[k]=o[k]};
+function hash(n){const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)}
+
+/* BMW 218i Gran Coupé — "badge match-cut" opening, then the Cartopia dossier. 172 BPM liquid DnB: beat 0.3488 s.
+   0-2.093  match cuts on the real BMW badges of this car (hood, wheel, steering, boot...), badge always at the same spot
+   2.093-3.488 black: rings draw, the badge lights up, "218i GRAN COUPÉ", logo rushes at the camera -> drop 3.488
+   3.488 title | 5.581 + 2.791*i four chapters | 16.744 numbers | 19.535 bonus (stamp 19.884)
+   21.628 price on an iDrive-style dial: 7 digits dialled in, press 24.767 | 25.814 sahibinden | 27.907 end card, fade 29.6-30 */
+const BT=60/172, BAR=BT*4;
+const TI=10*BT, C0=16*BT, CL=8*BT, TSP=48*BT, TBO=56*BT, TPR=62*BT, TSH=74*BT, TEN=80*BT;
+const BADGES=[[0,'headlight'],[2*BT,'wheel'],[3*BT,'cabin'],[4*BT,'rear'],[5*BT,'rear34r'],[5.5*BT,'cockpit']], TLG=6*BT;
+const SH=[
+ {t:TI,      img:'hero34',   fx:.5, z:1.24,yc:900, cut:'zoom'},
+ {t:C0,      img:'gear',     fx:.47,z:1.3, yc:900, cut:'blinds'},
+ {t:C0+CL,   img:'cabin',    fx:.45,z:1.28,yc:900, cut:'blinds'},
+ {t:C0+2*CL, img:'sunroof',  fx:.5, z:1.25,yc:900, cut:'blinds'},
+ {t:C0+3*CL, img:'headlight',fx:.38,z:1.28,yc:900, cut:'blinds'},
+ {t:TSP,     img:'cockpit',  fx:.45,z:1.2, yc:720, cut:'zoom'},
+ {t:TBO,     img:'front',    fx:.5, z:1.22,yc:900, cut:'zoom'},
+ {t:TPR,     img:'gear',     fx:.6, z:1.3, yc:1150,cut:'zoom'},
+ {t:TSH,     img:null}
+];
+const CH=[
+ {n:'01',t:'Şanzıman', hs:[{u:.42,v:.34,lx:440,ly:600,side:'r',a:'Otomatik Şanzıman',b:'D · M/S manuel mod'},
+                           {u:.53,v:.76,lx:330,ly:1500,side:'r',a:'Sürüş Modları',b:'Eco Pro · Comfort · Sport'}]},
+ {n:'02',t:'Teknoloji',hs:[{u:.44,v:.20,lx:420,ly:600,side:'r',a:'Multimedya Ekranı',b:'Apple CarPlay · Bluetooth'},
+                           {u:.35,v:.43,lx:120,ly:1500,side:'r',a:'Deri Direksiyon',b:'Çok fonksiyonlu · Hız sabitleyici'}]},
+ {n:'03',t:'Cam Tavan',hs:[{u:.47,v:.40,lx:300,ly:1480,side:'r',a:'Açılır Cam Tavan',b:'Ferah ve aydınlık kabin'}]},
+ {n:'04',t:'Tasarım',  hs:[{u:.31,v:.42,lx:360,ly:600,side:'r',a:'LED Farlar',b:'BMW LED far grubu'},
+                           {u:.33,v:.82,lx:420,ly:1500,side:'r',a:'Sis Farları',b:'Ön sis farı · Park sensörü'}]},
+];
+const SEC=[[0,''],[TI,'YENİ GELEN'],[C0,'01 · ŞANZIMAN'],[C0+CL,'02 · TEKNOLOJİ'],[C0+2*CL,'03 · CAM TAVAN'],[C0+3*CL,'04 · TASARIM'],[TSP,'TEKNİK DOSYA'],[TBO,'BONUS'],[TPR,'FİYAT'],[TSH,'MAĞAZAMIZ'],[TEN,'CARTOPIA']];
+
+SH.forEach((s,i)=>{
+  s.end=i<SH.length-1?SH[i+1].t:99;
+  if(!s.img) return;
+  const d=document.createElement('div');d.className='shot';d.style.zIndex=i;
+  const bb=document.createElement('div');bb.className='bb';bb.style.backgroundImage=`url(photos/blur/${s.img}.jpg)`;d.appendChild(bb);s.bb=bb;
+  const im=document.createElement('img');im.className='im';im.src=`photos/${s.img}.jpg`;d.appendChild(im);
+  const sh=document.createElement('div');sh.className='sh';d.appendChild(sh);
+  $('shots').appendChild(d);s.el=d;s.im=im;s.shade=sh;
+});
+const BS=BADGES.map(([t0,n],i)=>{const d=document.createElement('div');d.className='bs';const im=document.createElement('img');im.src=`photos/badge/${n}.jpg`;d.appendChild(im);$('bsW').appendChild(d);
+  return {t0,end:i<BADGES.length-1?BADGES[i+1][0]:TLG,el:d,im}});
+const badgeTf=k=>`translate(${540-594*k}px,${880-968*k}px) scale(${k})`;
+
+const gc=$('grain').getContext('2d'); const gimg=gc.createImageData(590,1010);
+function grain(f){let s=f*9301+49297;for(let i=0;i<gimg.data.length;i+=4){s=(s*9301+49297)%233280;const v=s/233280*255;gimg.data[i]=gimg.data[i+1]=gimg.data[i+2]=v;gimg.data[i+3]=255}gc.putImageData(gimg,0,0)}
+const pc=$('parts').getContext('2d'), lc=$('lines').getContext('2d');
+const P=[];for(let i=0;i<150;i++){const a=hash(i*3.1)*Math.PI*2,sp=500+hash(i*7.7)*1600;P.push({a,sp,sz:3+hash(i*1.3)*9,life:.8+hash(i*5.3)*1.0,star:hash(i*2.2)>.8})}
+function star(ctx,x,y,r){ctx.beginPath();ctx.moveTo(x,y-r);ctx.quadraticCurveTo(x+r*.1,y-r*.1,x+r,y);ctx.quadraticCurveTo(x+r*.1,y+r*.1,x,y+r);ctx.quadraticCurveTo(x-r*.1,y+r*.1,x-r,y);ctx.quadraticCurveTo(x-r*.1,y-r*.1,x,y-r);ctx.fill()}
+function burst(t,t0,cx,cy,cols,spd=.55){
+  const dt=t-t0; if(dt<0||dt>2) return;
+  for(const p of P){const k=dt/p.life; if(k>1) continue;
+    const d=p.sp*(1-Math.pow(1-cl(dt/1.2),3))*spd;
+    const x=cx+Math.cos(p.a)*d*1.1, y=cy+Math.sin(p.a)*d*.75+dt*dt*220;
+    pc.globalAlpha=(1-k)*.95; pc.fillStyle=p.star?'#FFFFFF':cols[Math.floor(hash(p.a)*cols.length)];
+    if(p.star) star(pc,x,y,p.sz*2.2); else {pc.beginPath();pc.arc(x,y,p.sz*(1-k*.5),0,7);pc.fill()}}
+  pc.globalAlpha=1;
+}
+function placeShot(s,t,m){
+  const im=s.im, w=im.naturalWidth, h=im.naturalHeight; if(!w) return;
+  const life=pr(t,s.t,s.end);
+  const W0=1080*s.z*(1+.045*eo2(life)); const sc=W0/w, W=W0, H=h*sc;
+  let x=cl(540-s.fx*W,1080-W,0), y=s.yc-H/2;
+  x=540+(x-540)*m; y=960+(y-960)*m;
+  s.X=x; s.Y=y; s.SC=sc*m; s.W=w; s.H=h;
+  im.style.transform=`translate(${x}px,${y}px) scale(${sc*m})`;
+  s.bb.style.transform=`scale(${(1.05+.05*life)*m})`;
+}
+const toScr=(s,u,v)=>[s.X+u*s.W*s.SC, s.Y+v*s.H*s.SC];
+const TR={zoom:.5,blinds:.5};
+const NB=6;
+function blindsPath(t,t0){
+  let p='', edges=[];
+  for(let i=0;i<NB;i++){const k=eio(pr(t,t0+i*.04,t0+i*.04+.25)); const x0=i*1080/NB, x1=(i+1)*1080/NB, h=1920*k;
+    p+=`M${x0-.5} 0 H${x1+.5} V${h} H${x0-.5} Z `; if(k>0&&k<1) edges.push([x0,x1,h]);}
+  return [p,edges];
+}
+
+/* bonus stamp */
+function drawStamp(){const c=$('stamp').getContext('2d'),X=270,Y=270; c.clearRect(0,0,540,540);
+  c.fillStyle='rgba(8,20,52,.72)'; c.beginPath(); c.arc(X,Y,250,0,7); c.fill();
+  c.strokeStyle='#CFE0FF'; c.lineWidth=8; c.beginPath(); c.arc(X,Y,250,0,7); c.stroke();
+  c.lineWidth=3; c.beginPath(); c.arc(X,Y,232,0,7); c.stroke(); c.beginPath(); c.arc(X,Y,160,0,7); c.stroke();
+  c.fillStyle='#CFE0FF'; c.font='700 30px P'; c.textAlign='center'; c.textBaseline='middle';
+  const txt='✦ CARTOPIA ✦ EKSPERTİZ ✦ CARTOPIA ✦ EKSPERTİZ '; const ch=[...txt];
+  ch.forEach((L,i)=>{const a=-Math.PI/2+i/ch.length*Math.PI*2; c.save(); c.translate(X+Math.cos(a)*197,Y+Math.sin(a)*197); c.rotate(a+Math.PI/2); c.fillText(L,0,0); c.restore()});
+  c.fillStyle='#FFFFFF'; c.font='italic 900 62px P'; c.fillText('DEĞİŞEN',X,Y-34);
+  const g=c.createLinearGradient(X-140,0,X+140,0); g.addColorStop(0,'#CFE0FF'); g.addColorStop(1,'#6EA0FF'); c.fillStyle=g; c.font='italic 900 76px P'; c.fillText('YOK',X,Y+40);
+}
+let stampDrawn=false;
+
+/* price: iDrive-style dial. Digits of 2.075.000 are dialled in one by one, then the knob is pressed. */
+const PRICE='2.075.000', DG=[...PRICE].map((ch,i)=>({ch,i})).filter(o=>o.ch!=='.');
+{const pr0=document.querySelector('#scr .pr'); [...PRICE].forEach(ch=>{const sp=document.createElement('span'); sp.textContent=ch; if(ch==='.') sp.className='dt'; pr0.appendChild(sp)});
+ const tl=document.createElement('span'); tl.className='tl'; tl.textContent='TL'; pr0.appendChild(tl);}
+const LAND=DG.map((o,i)=>TPR+3.5*BT+i*.75*BT), PRESS=TPR+9*BT;
+// ring angle (deg) at each landing: alternate direction like a hand turning the knob; a repeated digit gets a full turn
+const ANG=[]; {let a=-54, prev=null; DG.forEach((o,i)=>{const d=+o.ch, dir=i%2?-1:1; const target=-d*36; let delta=((dir*(target-a))%360+360)%360; if(delta<1) delta=360; a+=dir*delta; ANG.push(a); prev=d})}
+function ringAngle(t){let a0=-54, t0=TPR+2.6*BT; for(let i=0;i<LAND.length;i++){if(t<LAND[i]) return lerp(a0,ANG[i],eio(pr(t,t0,LAND[i]))); a0=ANG[i]; t0=LAND[i]+.03} return a0}
+const dc=$('dial').getContext('2d');
+function drawDial(t,glow,press){const X=450,Y=450,c=dc; c.clearRect(0,0,900,900);
+  const a=ringAngle(t)*Math.PI/180;
+  c.save(); c.translate(X,Y); c.scale(press,press);
+  // halo
+  const hg=c.createRadialGradient(0,0,250,0,0,440); hg.addColorStop(0,`rgba(110,160,255,${.18+.4*glow})`); hg.addColorStop(1,'rgba(110,160,255,0)'); c.fillStyle=hg; c.beginPath(); c.arc(0,0,440,0,7); c.fill();
+  // digit ring
+  c.strokeStyle='rgba(150,190,255,.35)'; c.lineWidth=2; c.beginPath(); c.arc(0,0,395,0,7); c.stroke(); c.beginPath(); c.arc(0,0,315,0,7); c.stroke();
+  c.textAlign='center'; c.textBaseline='middle';
+  for(let d=0;d<10;d++){const an=-Math.PI/2+d*Math.PI/5+a; const top=Math.cos(an+Math.PI/2); const hl=Math.pow(cl(top),40);
+    c.save(); c.translate(Math.cos(an)*355,Math.sin(an)*355); c.rotate(an+Math.PI/2);
+    c.fillStyle=`rgba(${lerp(150,255,hl)},${lerp(180,255,hl)},255,${.45+.55*hl})`; c.font=`italic 900 ${56+22*hl}px P`; c.fillText(String(d),0,4); c.restore()}
+  for(let i=0;i<60;i++){const an=i*Math.PI/30+a; c.strokeStyle='rgba(150,190,255,.3)'; c.lineWidth=2; c.beginPath(); c.moveTo(Math.cos(an)*318,Math.sin(an)*318); c.lineTo(Math.cos(an)*(i%6?326:334),Math.sin(an)*(i%6?326:334)); c.stroke()}
+  // knob: knurled metal edge
+  const mg=c.createLinearGradient(-260,-260,260,260); mg.addColorStop(0,'#E8EEF8'); mg.addColorStop(.45,'#7D8797'); mg.addColorStop(.55,'#B9C2D0'); mg.addColorStop(1,'#3B4250');
+  c.fillStyle=mg; c.beginPath(); c.arc(0,0,262,0,7); c.fill();
+  for(let i=0;i<150;i++){const an=i*Math.PI*2/150+a; c.strokeStyle=i%2?'rgba(20,24,32,.55)':'rgba(255,255,255,.35)'; c.lineWidth=3; c.beginPath(); c.moveTo(Math.cos(an)*232,Math.sin(an)*232); c.lineTo(Math.cos(an)*262,Math.sin(an)*262); c.stroke()}
+  c.strokeStyle='rgba(255,255,255,.5)'; c.lineWidth=2; c.beginPath(); c.arc(0,0,262,0,7); c.stroke();
+  // glossy black face
+  const fg=c.createRadialGradient(-70,-90,20,0,0,232); fg.addColorStop(0,'#3A4052'); fg.addColorStop(.5,'#12151D'); fg.addColorStop(1,'#05060A'); c.fillStyle=fg; c.beginPath(); c.arc(0,0,228,0,7); c.fill();
+  c.save(); c.beginPath(); c.arc(0,0,228,0,7); c.clip(); c.fillStyle='rgba(255,255,255,.07)'; c.beginPath(); c.ellipse(-40,-120,220,110,-.5,0,7); c.fill(); c.restore();
+  // arrows on the face rotate with the knob
+  c.save(); c.rotate(a); c.strokeStyle=`rgba(207,224,255,${.55+.45*glow})`; c.lineWidth=5; c.lineCap='round';
+  for(let k=0;k<4;k++){c.save(); c.rotate(k*Math.PI/2); c.beginPath(); c.moveTo(-18,-168); c.lineTo(0,-186); c.lineTo(18,-168); c.stroke(); c.restore()} c.restore();
+  c.fillStyle=`rgba(110,160,255,${.25+.75*glow})`; c.beginPath(); c.arc(0,0,10+8*glow,0,7); c.fill();
+  c.restore();
+  // pointer at 12 o'clock
+  c.fillStyle='#FFFFFF'; c.shadowColor='#6EA0FF'; c.shadowBlur=24; c.beginPath(); c.moveTo(X-16,Y-452); c.lineTo(X+16,Y-452); c.lineTo(X,Y-420); c.fill(); c.shadowBlur=0;
+}
+
+window.render=function(t,frame){
+  grain(frame||0); pc.clearRect(0,0,1080,1920); lc.clearRect(0,0,1080,1920);
+  let sh=0; for(const [tt,amp] of [[TI,24],[TBO+BT,26],[PRESS,24],[TSH,8],[TEN,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
+  for(const [tt] of BADGES){const d=t-tt; if(d>=0&&d<.25) sh+=7*Math.exp(-d*16)*Math.sin(d*90)}
+  $('stage').style.transform=`translate(${sh*.5}px,${sh}px)`;
+
+  /* ---- intro: badge match cuts 0-2.093, logo draw 2.093-3.488 ---- */
+  S($('intro'),{display:t<TI+.02?'block':'none'});
+  BS.forEach(b=>{const on=t>=b.t0&&t<b.end; b.el.style.display=on?'block':'none';
+    if(on){const life=pr(t,b.t0,b.end+.05); b.im.style.transform=badgeTf(.95+.1*eo2(life)); b.el.style.filter=`brightness(${1.12+.5*Math.exp(-(t-b.t0)*14)}) contrast(1.08) saturate(1.05)`}});
+  {const on=t>=TLG&&t<TI+.02; S($('lgW'),{display:on?'block':'none'});
+   if(on){const d=t-TLG;
+     const L1=2*Math.PI*214, L2=2*Math.PI*188, k1=eio(pr(d,.0,.45)), k2=eio(pr(d,.1,.55));
+     S($('r1'),{strokeDasharray:L1,strokeDashoffset:L1*(1-k1),transform:'rotate(-90deg)',transformOrigin:'540px 880px',stroke:`rgba(${lerp(120,230,pr(d,.4,.6))},${lerp(130,240,pr(d,.4,.6))},${lerp(150,255,pr(d,.4,.6))},1)`});
+     S($('r2'),{strokeDasharray:L2,strokeDashoffset:-L2*(1-k2),transform:'rotate(-90deg)',transformOrigin:'540px 880px',opacity:.8});
+     const lk=eo(pr(d,.5,.85)); // badge lights up: grey outline -> full colour, white bloom
+     S($('lgB'),{opacity:cl(pr(d,.35,.55)),filter:`grayscale(${1-lk}) brightness(${.35+.85*lk+.6*Math.exp(-Math.max(0,d-.6)*7)*(d>.6?1:0)}) drop-shadow(0 0 ${30*lk}px rgba(180,210,255,.8))`,clipPath:`circle(${lerp(150,170,lk)}px at 540px 880px)`});
+     $('lgB').querySelector('img').style.transform=badgeTf(1+.03*lk);
+     const tk=eo(pr(d,.62,.95)); S($('lgT'),{opacity:tk,transform:`translateY(${(1-tk)*40}px)`});
+     $('lgT').querySelector('.b').style.letterSpacing=(.6+.3*(1-tk))+'em';
+     S($('lgK'),{opacity:eo(pr(d,.15,.5))*(1-pr(d,1.05,1.2)),letterSpacing:(.55+.25*(1-eo(pr(d,.15,.8))))+'em'});
+     const out=ein(pr(t,TI-.22,TI)); // rush at the camera
+     S($('lgW'),{transform:`scale(${1+1.4*out})`,transformOrigin:'540px 880px',opacity:1-out*.85,filter:`blur(${out*10}px)`});
+   }}
+
+  /* ---- shots ---- */
+  SH.forEach((s,i)=>{
+    if(!s.el) return;
+    const nx=SH[i+1], tail=nx&&nx.img?TR[nx.cut]:0;
+    const vis=t>=s.t&&t<s.end+tail;
+    s.el.style.display=vis?'block':'none'; if(!vis) return;
+    let m=1, op=1;
+    if(s.cut==='zoom'&&t<s.t+.5){const k=eo(pr(t,s.t,s.t+.5)); m=1.25-.25*k; op=s.t===TI?1:k}
+    if(t>=s.end&&nx&&nx.cut==='zoom') m=1+.7*eio(pr(t,s.end,s.end+.5));
+    placeShot(s,t,m); s.el.style.opacity=op;
+    if(s.cut==='blinds'&&t<s.t+.5){const [p,e]=blindsPath(t,s.t); s.el.style.clipPath=`path('${p}')`;
+      lc.strokeStyle='rgba(207,224,255,.95)'; lc.lineWidth=4; lc.shadowColor='#6EA0FF'; lc.shadowBlur=20;
+      for(const [a,b,h] of e){lc.beginPath();lc.moveTo(a,h);lc.lineTo(b,h);lc.stroke()} lc.shadowBlur=0}
+    else s.el.style.clipPath='none';
+    let br=s.img==='gear'?1.45:1.14, sat=1.08;
+    if(s.t===TPR){br=1.0-.62*eo2(pr(t,TPR+.05,TPR+.7)); sat=.7}
+    s.el.style.filter=`brightness(${br}) saturate(${sat}) contrast(1.1)`;
+    s.shade.style.opacity=s.img==='cockpit'?1:.6;
+  });
+  $('dim').style.opacity=t>=TSP&&t<TBO?.45*eo(pr(t,TSP+.1,TSP+.5))*(1-pr(t,TBO-.2,TBO)):0;
+
+  /* flash */
+  const fx=(tt,a,k)=>t>=tt?a*Math.exp(-(t-tt)*k):0;
+  let fl=Math.max(fx(TI,.8,6),fx(TSP,.3,9),fx(TBO,.3,9),fx(PRESS,.7,6),fx(TSH,.4,7),fx(TEN,.5,7),fx(TLG+.6,.25,8));
+  for(const [tt] of BADGES) fl=Math.max(fl,fx(tt,.22,16));
+  $('flash').style.opacity=fl;
+
+  /* frame: appears with the title */
+  const frOut=t>=TEN?1-eo(pr(t,TEN,TEN+.3)):1;
+  S($('top'),{opacity:eo(pr(t,TI+.1,TI+.5))*frOut});
+  S($('foot'),{opacity:eo(pr(t,TI+.15,TI+.6))*frOut});
+  $('foot').querySelector('.line').style.transform=`scaleX(${eo(pr(t,TI+.15,TI+.9))})`;
+  let si=0; for(let i=0;i<SEC.length;i++) if(t>=SEC[i][0]) si=i;
+  const sk=si>0?eio(pr(t,SEC[si][0],SEC[si][0]+.35)):1;
+  $('secA').textContent=si>0?SEC[si-1][1]:''; $('secB').textContent=SEC[si][1];
+  $('secA').style.transform=`translateY(${-sk*44}px)`; $('secB').style.transform=`translateY(${(1-sk)*44}px)`;
+
+  /* outlined BMW along the left edge during the title */
+  {const on=t>=TI+.1&&t<C0+.05; S($('vword'),{display:on?'block':'none'});
+   if(on){const k=eo(pr(t,TI+.1,TI+.8)), out=eio(pr(t,C0-.28,C0)); const drift=(t-TI)*-22;
+     S($('vword'),{opacity:k*(1-out)*.9,transform:`translate(${-40-(1-k)*120}px,${1560+(1-k)*300+drift-out*200}px) rotate(-90deg)`})}}
+  {const on=t>=TI+.05&&t<C0; S($('kick'),{display:on?'block':'none',opacity:eo(pr(t,TI+.05,TI+.5))*(1-pr(t,C0-.3,C0)),letterSpacing:(.5+.2*(1-eo(pr(t,TI,TI+1))))+'em'})}
+
+  /* title */
+  {const on=t>=TI&&t<C0+.03; S($('ttl'),{display:on?'block':'none',opacity:1-ein(pr(t,C0-.28,C0))});
+   if(on){const q=$('ttl'); const a=q.querySelector('.a'),b=q.querySelector('.b'),r=q.querySelector('.r'),c=q.querySelector('.c');
+     S(a,{opacity:eo(pr(t,TI+.08,TI+.4)),transform:`translateX(${(1-eo(pr(t,TI+.08,TI+.5)))*60}px)`});
+     const bk=back(pr(t,TI,TI+.35)); S(b,{opacity:cl(pr(t,TI,TI+.08)),transform:`translateX(${(1-cl(bk,0,1.1))*220}px) skewX(${(1-cl(bk))*-12}deg)`,filter:`blur(${(1-cl(bk))*14}px)`});
+     r.style.transform=`scaleX(${eo(pr(t,TI+.3,TI+.8))})`;
+     S(c,{opacity:eo(pr(t,TI+.5,TI+.85)),transform:`translateY(${(1-eo(pr(t,TI+.5,TI+.85)))*24}px)`});}}
+
+  /* spec sheet: one row per beat */
+  {const on=t>=TSP+.05&&t<TBO+.02; S($('spec'),{display:on?'block':'none'});
+   if(on){[...$('spec').children].forEach((row,i)=>{const t0=TSP+.5*BT+i*BT; const k=eo(pr(t,t0,t0+.28)), out=eio(pr(t,TBO-.3+i*.03,TBO));
+     S(row,{opacity:k*(1-out),transform:`translateY(${(1-k)*30-out*30}px)`});
+     row.querySelector('.d').style.transform=`scaleX(${eo(pr(t,t0+.05,t0+.38))})`;
+     S(row.querySelector('.v'),{opacity:eo(pr(t,t0+.12,t0+.36)),transform:`translateX(${(1-eo(pr(t,t0+.12,t0+.42)))*40}px)`});})}}
+
+  /* chapters */
+  let ci=-1; for(let i=0;i<4;i++) if(t>=C0+i*CL&&t<C0+(i+1)*CL) ci=i;
+  const chOn=ci>=0;
+  S($('chap'),{display:chOn?'block':'none'});
+  ['hs0','hs1','lab0','lab1'].forEach(id=>$(id).style.display=chOn?'block':'none');
+  $('ann').style.display=chOn?'block':'none';
+  if(chOn){const C=CH[ci], c0=C0+ci*CL, d=t-c0, s=SH[1+ci], out=eio(pr(d,CL-.3,CL-.05));
+    const q=$('chap'); q.querySelector('.n').textContent=C.n; q.querySelector('.t').textContent=C.t;
+    const nk=eo(pr(d,.25,.6)); S(q.querySelector('.n'),{opacity:nk*(1-out),transform:`translateY(${(1-nk)*-50}px)`});
+    const tk=eo(pr(d,.35,.7)); S(q.querySelector('.t'),{opacity:tk*(1-out),transform:`translateX(${(1-tk)*-80}px)`});
+    q.querySelector('.bar').style.transform=`scaleX(${eo(pr(d,.4,.9))*(1-out)})`;
+    [0,1].forEach(j=>{const h=C.hs[j]; if(!h){['hs','lab'].forEach(p=>$(p+j).style.display='none'); $('ln'+j).style.opacity=0; return}
+      const d0=j?2*BT+.35:.45+0*BT; const [x,y]=toScr(s,h.u,h.v);
+      const dk=back(pr(d,d0,d0+.25)), lk=eio(pr(d,d0+.12,d0+.42)), bk=eo(pr(d,d0+.32,d0+.62));
+      const hs=$('hs'+j); S(hs,{position:'absolute',left:x+'px',top:y+'px',opacity:cl(dk)*(1-out)});
+      hs.querySelector('.dot').style.transform=`scale(${cl(dk,0,1.3)})`;
+      const ph=((d-d0)*1.5)%1; S(hs.querySelector('.ring'),{transform:`scale(${1+ph*3})`,opacity:d>d0?(1-ph):0});
+      const kx=x+(h.lx-x)*.35, ky=h.ly, L1=Math.hypot(kx-x,ky-y), L2=Math.abs(h.lx-kx), Lt=L1+L2, dl=lk*Lt;
+      let path=`M${x} ${y} `; if(dl<=L1){const f=dl/L1; path+=`L${x+(kx-x)*f} ${y+(ky-y)*f}`} else {path+=`L${kx} ${ky} L${kx+(h.lx-kx)*((dl-L1)/L2)} ${ky}`}
+      const ln=$('ln'+j); ln.setAttribute('d',path); ln.style.opacity=(lk>0?1:0)*(1-out);
+      const lab=$('lab'+j); lab.querySelector('b').textContent=h.a; lab.querySelector('i').textContent=h.b;
+      const lw=lab.offsetWidth, lh=lab.offsetHeight;
+      const lx=h.side==='r'?h.lx:h.lx-lw, ly=h.ly-lh/2;
+      S(lab,{left:lx+'px',top:ly+'px',opacity:bk*(1-out),transform:`translateX(${(1-bk)*(h.side==='r'?-30:30)}px) scale(${.92+.08*bk})`,transformOrigin:h.side==='r'?'0 50%':'100% 50%',filter:`blur(${(1-bk)*6}px)`});
+    });
+  }
+
+  /* bonus stamp */
+  {const on=t>=TBO&&t<TPR; ['stamp','bchip','bsub'].forEach(id=>S($(id),{display:on?'block':'none'}));
+   if(on&&!stampDrawn){drawStamp();stampDrawn=true}
+   if(on){const ti=TBO+BT, k=ein(pr(t,TBO+.1,ti)), out=eio(pr(t,TPR-.28,TPR-.03));
+     S($('stamp'),{opacity:cl(pr(t,TBO+.1,TBO+.2))*(1-out),transform:`scale(${2.3-1.3*k+(t>=ti?.04*Math.exp(-(t-ti)*10):0)}) rotate(${-28+18*k}deg)`,filter:`drop-shadow(0 ${30*k}px ${40*k}px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(110,160,255,${.5*k}))`});
+     const ck=back(pr(t,ti+.1,ti+.4)); S($('bchip'),{opacity:cl(ck)*(1-out),transform:`translateY(${(1-cl(ck,0,1.1))*30}px)`});
+     const sk=eo(pr(t,ti+.35,ti+.8)); S($('bsub'),{opacity:sk*(1-out),transform:`translateY(${(1-sk)*30}px)`,letterSpacing:(.02+.06*(1-sk))+'em'});
+     burst(t,ti,540,990,['#CFE0FF','#8DB6FF'],.35);}}
+
+  /* price: iDrive dial */
+  {const suOn=t>=TPR+.05&&t<TPR+2.6*BT; S($('sus'),{display:suOn?'block':'none'});
+   if(suOn){const a=$('sus').querySelector('.a'),b=$('sus').querySelector('.b');
+     S(a,{opacity:eo(pr(t,TPR+.08,TPR+.3)),transform:`translateY(${(1-eo(pr(t,TPR+.08,TPR+.3)))*40}px)`});
+     const bk=back(pr(t,TPR+.15,TPR+.42)); S(b,{opacity:cl(bk),transform:`scale(${.75+.25*cl(bk,0,1.1)})`});
+     S($('sus'),{opacity:1-ein(pr(t,TPR+2.1*BT,TPR+2.6*BT))});}
+   const on=t>=TPR+.05&&t<TSH; ['scr','dial'].forEach(id=>S($(id),{display:on?'block':'none'}));
+   if(on){const out=eio(pr(t,TSH-.3,TSH-.05));
+     const dk=eo(pr(t,TPR+.1,TPR+.6)); const pp=t>=PRESS?1-.06*Math.sin(Math.PI*pr(t,PRESS-.06,PRESS+.12)):(t>=PRESS-.06?1-.06*pr(t,PRESS-.06,PRESS):1);
+     const glow=Math.max(...LAND.map(L=>t>=L?Math.exp(-(t-L)*9):0), t>=PRESS?Math.min(1,.5+Math.exp(-(t-PRESS)*3)):0);
+     drawDial(t,glow,pp);
+     S($('dial'),{opacity:dk*(1-out),transform:`translateY(${(1-dk)*260}px) scale(${.85+.15*dk})`});
+     const sk=eo(pr(t,TPR+1.6*BT,TPR+2.8*BT)); S($('scr'),{opacity:sk*(1-out),transform:`translateY(${(1-sk)*-40}px) scale(${(.96+.04*sk)*(t>=PRESS?1+.05*Math.exp(-(t-PRESS)*7):1)})`,
+       borderColor:t>=PRESS?`rgba(${lerp(150,230,Math.exp(-(t-PRESS)*3))},210,255,.8)`:'rgba(150,190,255,.45)'});
+     const spans=[...document.querySelectorAll('#scr .pr span')];
+     DG.forEach((o,i)=>{const L=LAND[i], fly=pr(t,L,L+.16), sp=spans[o.i];
+       const k=t>=L+.16?back(pr(t,L+.16,L+.36)):0;
+       S(sp,{opacity:t>=L+.16?1:.12,transform:`translateY(${(1-cl(k,0,1.2))*-26}px) scale(${t>=L+.16?.9+.1*cl(k,0,1.15):1})`,color:t>=L+.16?'#FFFFFF':'rgba(150,190,255,.6)',textShadow:t>=L+.16?`0 0 ${30*Math.exp(-(t-L-.16)*5)+(t>=PRESS?24:0)}px rgba(150,190,255,.9)`:'none'});
+       if(t<L+.16) sp.textContent=t>=L-.5?String(Math.floor(hash(Math.floor(t*30)+i*7)*10)):'0';
+       else sp.textContent=o.ch;
+       if(fly>0&&fly<1){ // digit flies from the pointer to its slot
+         const r=sp.getBoundingClientRect(), tx=r.left+r.width/2-$('stage').getBoundingClientRect().left, ty=r.top+r.height/2;
+         const x0=540, y0=770+450-450+20, e=eio(fly); const x=lerp(x0,tx,e), y=lerp(y0,ty,e)-Math.sin(Math.PI*e)*120;
+         pc.save(); pc.fillStyle='#FFFFFF'; pc.shadowColor='#8DB6FF'; pc.shadowBlur=30; pc.font=`italic 900 ${lerp(90,150,e)}px P`; pc.textAlign='center'; pc.textBaseline='middle'; pc.fillText(o.ch,x,y); pc.restore()}
+     });
+     const tl=spans[spans.length-1], tk=back(pr(t,PRESS,PRESS+.3)); S(tl,{opacity:cl(tk),transform:`translateX(${(1-cl(tk,0,1.1))*40}px)`});
+     document.querySelector('#scr .sw').style.left=lerp(-300,1000,pr(t,PRESS+.05,PRESS+.6))+'px';
+   }
+   burst(t,PRESS,540,560,['#CFE0FF','#8DB6FF','#FFFFFF'],.5);
+   S($('priceGlow'),{top:'220px',opacity:t>=PRESS-.05&&t<TSH?(.25+.6*eo(pr(t,PRESS,PRESS+.3)))*(1-pr(t,TSH-.3,TSH)):0});
+   const ck=back(pr(t,PRESS+.35,PRESS+.65));
+   S($('pChips'),{display:t>=PRESS+.3&&t<TSH?'flex':'none',opacity:cl(ck)*(1-pr(t,TSH-.3,TSH-.05)),transform:`translateY(${(1-cl(ck,0,1.1))*40}px)`});
+  }
+
+  /* sahibinden, end card */
+  SHB.render(t,TSH,TEN-TSH);
+  S($('end'),{display:t>=TEN?'block':'none'});
+  if(t>=TEN){
+    const e1=eo(pr(t,TEN+.05,TEN+.55)), e2=eo(pr(t,TEN+.25,TEN+.75)), e3=back(pr(t,TEN+.45,TEN+.85));
+    S($('endLogo'),{opacity:e1,transform:`translateX(-50%) scale(${1.25-.25*e1})`,filter:`blur(${(1-e1)*20}px)`});
+    S($('slogan'),{opacity:e2,transform:`translateY(${(1-e2)*60}px)`});
+    S($('cta'),{opacity:cl(e3),transform:`translateY(${(1-cl(e3,0,1.2))*40}px)`});
+  }
+  $('stage').style.filter=`brightness(${1-pr(t,29.6,30.0)})`;
+};
+window.render(0,0);
+</script>
+</body></html>
