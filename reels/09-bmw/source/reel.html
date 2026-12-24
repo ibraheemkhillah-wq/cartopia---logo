@@ -154,7 +154,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#02050E}
 
   <div id="intro" class="abs">
     <div id="bsW"></div>
-    <div id="lgW" class="abs"><div id="lgK">CARTOPIA SUNAR</div><div id="lgB"><img src="photos/badge/steering.jpg" alt=""></div>
+    <div id="lgW" class="abs"><div id="lgK">CARTOPIA SUNAR</div><div id="lgB"><img src="photos/badge/flat.jpg" alt=""></div>
       <svg id="lgR" width="1080" height="1920"><circle id="r1" cx="540" cy="880" r="214" fill="none" stroke="#CFE0FF" stroke-width="4"/><circle id="r2" cx="540" cy="880" r="188" fill="none" stroke="#CFE0FF" stroke-width="2"/></svg>
       <div id="lgT"><div class="a">218i</div><div class="b">GRAN COUPÉ</div></div></div>
   </div>
@@ -194,8 +194,8 @@ function hash(n){const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)}
    3.488 title | 5.581 + 2.791*i four chapters | 16.744 numbers | 19.535 bonus (stamp 19.884)
    21.628 price on an iDrive-style dial: 7 digits dialled in, press 24.767 | 25.814 sahibinden | 27.907 end card, fade 29.6-30 */
 const BT=60/172, BAR=BT*4;
-const TI=16*BT, C0=21*BT, CL=7*BT, TSP=49*BT, TBO=56*BT, TPR=62*BT, TSH=74*BT, TEN=80*BT;
-const BADGES=[[0,'headlight'],[1.5,'wheel'],[3,'rear'],[4,'cabin'],[5,'rear34l'],[6,'cockpit'],[7,'headlight'],[7.5,'rear34r'],[8,'wheel'],[8.5,'cabin'],[9,'rear'],[9.5,'cockpit']].map(([b,n])=>[b*BT,n]), TLG=10*BT;
+const TI=16*BT, C0=21*BT, CL=7*BT, TSP=49*BT, TBO=55*BT, TPR=62*BT, TSH=74*BT, TEN=80*BT;
+const BADGES=[[0,'glow'],[1.5,'headlight'],[3,'crest'],[4,'wheel'],[5,'rear'],[6,'cabin'],[7,'glow'],[7.5,'rear34r'],[8,'crest'],[8.5,'cockpit'],[9,'rear34l'],[9.5,'steering']].map(([b,n])=>[b*BT,n]), TLG=10*BT;
 const SH=[
  {t:TI,      img:'hero34',   fx:.5, z:1.24,yc:900, cut:'zoom'},
  {t:C0,      img:'gear',     fx:.47,z:1.3, yc:900, cut:'blinds'},
@@ -318,7 +318,7 @@ function drawDial(t,glow,press){const X=450,Y=450,c=dc; c.clearRect(0,0,900,900)
 
 window.render=function(t,frame){
   grain(frame||0); pc.clearRect(0,0,1080,1920); lc.clearRect(0,0,1080,1920);
-  let sh=0; for(const [tt,amp] of [[TI,24],[TBO+BT,26],[PRESS,24],[TSH,8],[TEN,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
+  let sh=0; for(const [tt,amp] of [[TI,24],[TBO+3.5*BT,26],[PRESS,24],[TSH,8],[TEN,8]]){const d=t-tt; if(d>=0&&d<.5) sh+=amp*Math.exp(-d*9)*Math.sin(d*70)}
   for(const [tt] of BADGES){const d=t-tt; if(d>=0&&d<.25) sh+=7*Math.exp(-d*16)*Math.sin(d*90)}
   $('stage').style.transform=`translate(${sh*.5}px,${sh}px)`;
 
@@ -394,7 +394,7 @@ window.render=function(t,frame){
 
   /* spec sheet: one row per beat */
   {const on=t>=TSP+.05&&t<TBO+.02; S($('spec'),{display:on?'block':'none'});
-   if(on){[...$('spec').children].forEach((row,i)=>{const t0=TSP+.5*BT+i*BT; const k=eo(pr(t,t0,t0+.28)), out=eio(pr(t,TBO-.3+i*.03,TBO));
+   if(on){[...$('spec').children].forEach((row,i)=>{const t0=TSP+.4*BT+i*.8*BT; const k=eo(pr(t,t0,t0+.28)), out=eio(pr(t,TBO-.3+i*.03,TBO));
      S(row,{opacity:k*(1-out),transform:`translateY(${(1-k)*30-out*30}px)`});
      row.querySelector('.d').style.transform=`scaleX(${eo(pr(t,t0+.05,t0+.38))})`;
      S(row.querySelector('.v'),{opacity:eo(pr(t,t0+.12,t0+.36)),transform:`translateX(${(1-eo(pr(t,t0+.12,t0+.42)))*40}px)`});})}}
@@ -429,8 +429,8 @@ window.render=function(t,frame){
   /* bonus stamp */
   {const on=t>=TBO&&t<TPR; ['stamp','bchip','bsub'].forEach(id=>S($(id),{display:on?'block':'none'}));
    if(on&&!stampDrawn){drawStamp();stampDrawn=true}
-   if(on){const ti=TBO+BT, k=ein(pr(t,TBO+.1,ti)), out=eio(pr(t,TPR-.28,TPR-.03));
-     S($('stamp'),{opacity:cl(pr(t,TBO+.1,TBO+.2))*(1-out),transform:`scale(${2.3-1.3*k+(t>=ti?.04*Math.exp(-(t-ti)*10):0)}) rotate(${-28+18*k}deg)`,filter:`drop-shadow(0 ${30*k}px ${40*k}px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(110,160,255,${.5*k}))`});
+   if(on){const ti=TBO+3.5*BT, k=ein(pr(t,ti-.38,ti)), out=eio(pr(t,TPR-.28,TPR-.03));
+     S($('stamp'),{opacity:cl(pr(t,ti-.38,ti-.28))*(1-out),transform:`scale(${2.3-1.3*k+(t>=ti?.04*Math.exp(-(t-ti)*10):0)}) rotate(${-28+18*k}deg)`,filter:`drop-shadow(0 ${30*k}px ${40*k}px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(110,160,255,${.5*k}))`});
      const ck=back(pr(t,ti+.1,ti+.4)); S($('bchip'),{opacity:cl(ck)*(1-out),transform:`translateY(${(1-cl(ck,0,1.1))*30}px)`});
      const sk=eo(pr(t,ti+.35,ti+.8)); S($('bsub'),{opacity:sk*(1-out),transform:`translateY(${(1-sk)*30}px)`,letterSpacing:(.02+.06*(1-sk))+'em'});
      burst(t,ti,540,990,['#CFE0FF','#8DB6FF'],.35);}}

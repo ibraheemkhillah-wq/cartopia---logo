@@ -102,7 +102,7 @@ def bar_of(t): return int(np.floor((t - A0 + 1e-6) / BAR)) % 4
 CH = [[55, 58, 62], [51, 55, 58], [50, 53, 58], [53, 57, 60]]     # Gm Eb Bb F
 TI, TLG = 16 * B, 10 * B
 C0, CL = 21 * B, 7 * B
-TSP, TBO, TPR, TSH, TEN = 49 * B, 56 * B, 62 * B, 74 * B, 80 * B
+TSP, TBO, TPR, TSH, TEN = 49 * B, 55 * B, 62 * B, 74 * B, 80 * B
 CUTS = [k * B for k in (0, 1.5, 3, 4, 5, 6, 7, 7.5, 8, 8.5, 9, 9.5)]
 def bar_of(t): return int(np.floor((t - TI + 1e-6) / BAR)) % 4
 CH = [[62, 65, 69], [58, 62, 65], [60, 65, 69], [60, 64, 67]]     # Dm Bb F C
@@ -204,10 +204,10 @@ for c in range(4):
     add(fx, ping(86), c0 + .45, .08)
     if c != 2: add(fx, ping(93), c0 + 2 * B + .35, .08)
 add(fx, whoosh(.5, 600, 7000), TSP - .4, .3)
-for i in range(6): add(fx, blip(1500 + 220 * i, .025), TSP + .5 * B + i * B + .12, .07)
+for i in range(6): add(fx, blip(1500 + 220 * i, .025), TSP + .4 * B + i * .8 * B + .12, .07)
 add(fx, whoosh(.5, 600, 7000), TBO - .4, .3)
-add(fx, thump(), TBO + B, .9); add(fx, hit(.6, 1.4), TBO + B, .45)
-for i, m in enumerate((81, 86, 89)): add(fx, ping(m), TBO + B + .15 + i * .07, .06)
+add(fx, riser(.9), TBO + 3.5 * B - .9, .2); add(fx, thump(), TBO + 3.5 * B, .9); add(fx, hit(.6, 1.4), TBO + 3.5 * B, .45)
+for i, m in enumerate((81, 86, 89)): add(fx, ping(m), TBO + 3.5 * B + .15 + i * .07, .06)
 
 # ---------- price 21.628-25.814: breakdown, dial ratchet, press ----------
 harmony(TPR, TPR + 9 * B, bass_on=False, keys_on=False, g=.9)
