@@ -349,3 +349,27 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #seatarona #ikincielaraba #satılıkaraba #başakşehir
 ```
+
+## Araba Sözlüğü · DSG şanzıman nedir? (Ocak, kaydırmalı 3 sayfa, en açık sütun)
+```
+DSG şanzıman nedir? ⚙️
+
+DSG (Direct Shift Gearbox), iki kavramalı bir otomatik şanzımandır.
+🔹 Kavrama 1 → 1, 3, 5, 7. vitesler
+🔹 Kavrama 2 → 2, 4, 6 ve geri vites
+Sıradaki vites hep hazır bekler, bu yüzden geçişler kesintisiz ve milisaniyeler içinde olur ⚡
+
+✅ Hızlı vites geçişi · Düşük yakıt tüketimi · Konforlu sürüş
+⚠️ Dur-kalkta titreme yapabilir, bakımı ihmal edilmemeli
+
+💡 DSG'li araç alırken servis kayıtlarını sorun ve mutlaka test sürüşü yapın.
+
+Kaydet, araç alırken işine yarayacak 📌
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #dsg #otomatikvites #arabasözlüğü #ikincielaraba
+```
