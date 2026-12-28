@@ -373,3 +373,31 @@ Cartopia | Hızlı Satış, Garantili Alış!
 
 #cartopia #dsg #otomatikvites #arabasözlüğü #ikincielaraba
 ```
+
+## Karşılaştırma ① · Renault Clio 2024 vs Opel Corsa 2022 (Ocak, kaydırmalı 4 sayfa, açık sütun)
+```
+Clio mu, Corsa mı? 🤔 İki otomatik şehir aracı, yan yana!
+
+🚗 2024 Renault Clio 1.0 TCe
+🔹 90 hp · Otomatik · 63.000 km
+🔹 Değişensiz · 1 parça lokal boya · TRAMER 2 adet bedelsiz
+💰 1.180.000 TL
+
+🚗 2022 Opel Corsa 1.2 Turbo
+🔹 100 hp · Otomatik · 105.000 km
+🔹 Değişensiz · TRAMER kaydı yok
+💰 1.080.000 TL
+
+👉 Yeni ve az kilometreli istiyorsanız: Clio
+👉 Daha güçlü motor ve temiz geçmiş istiyorsanız: Corsa
+
+Siz hangisini seçerdiniz? Yorumlara yazın 👇
+🏦 Uygun kredi imkânı · Test sürüşü için DM veya WhatsApp
+━━━━━━━━━━
+Cartopia | Hızlı Satış, Garantili Alış!
+📍 Başakşehir, İstanbul
+💬 WhatsApp: +90 555 575 50 80
+🚗 Sahibinden'de bizi arayın: "Cartopia Başakşehir"
+
+#cartopia #renaultclio #opelcorsa #karşılaştırma #ikincielaraba
+```
